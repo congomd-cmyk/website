@@ -1,0 +1,20 @@
+{
+  "name": "El Congo Allen",
+  "full_name": "Daniel \"El Congo\" Allen",
+  "url": "https://elcongoallen.com",
+  "share_image": "/assets/el-congo-allen-golden-trumpet.jpeg",
+  "city": "Berlin",
+  "country": "DE",
+  "email": "booking@elcongoallen.com",
+  "phone": "",
+  "social": {
+    "instagram": "",
+    "youtube": "",
+    "spotify": "",
+    "bandcamp": "https://sonicinterventions.bandcamp.com/album/do-you-remember",
+    "facebook": ""
+  },
+  "impressum": "Daniel Allen Oberto\n[Street and number]\n[Postcode] Berlin\nEmail: booking@elcongoallen.com",
+  "hero_image": "/assets/live.jpg",
+  "about_image": "/assets/el-congo-allen-golden-trumpet.jpeg"
+}

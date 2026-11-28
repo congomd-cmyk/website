@@ -1,0 +1,21 @@
+{%- set c = i18n[locale] -%}
+<section class="section contact" id="contact">
+<div class="wrap">
+<div class="contact-intro">
+<h2 class="h2">{{ c.contact_title }}</h2>
+<p>{{ c.contact_text }}</p>
+<p><a href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.phone %}<br><a href="tel:{{ site.phone | replace(' ', '') }}">{{ site.phone }}</a>{% endif %}</p>
+</div>
+<form class="form" name="booking" method="POST" action="{{ c.prefix }}/thanks/" data-netlify="true" netlify-honeypot="company">
+<input type="hidden" name="form-name" value="booking">
+<input type="hidden" name="language" value="{{ locale }}">
+<p class="hp"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
+<label>{{ c.form.name }}<input type="text" name="name" required autocomplete="name"></label>
+<label>{{ c.form.email }}<input type="email" name="email" required autocomplete="email"></label>
+<label>{{ c.form.type }}<select name="type">{% for t in c.form.types %}<option{% if preselect == loop.index0 %} selected{% endif %}>{{ t }}</option>{% endfor %}</select></label>
+<label>{{ c.form.date }}<input type="text" name="date_city"></label>
+<label class="full">{{ c.form.message }}<textarea name="message" rows="5" required></textarea></label>
+<button class="pill pill-gold" type="submit">{{ c.form.send }}</button>
+</form>
+</div>
+</section>

@@ -1,0 +1,31 @@
+---js
+{
+  layout: "base.njk",
+  pagination: { data: "servicePages", size: 1, alias: "s" },
+  permalink: (d) => d.s.url,
+  eleventyComputed: {
+    locale: (d) => d.s.locale,
+    title: (d) => d.s.seo_title,
+    description: (d) => d.s.seo_description,
+    alts: (d) => d.s.alts,
+    preselect: (d) => d.s.index
+  }
+}
+---
+{%- set c = i18n[s.locale] -%}
+<section class="svc-hero">
+<div class="wrap">
+<p class="crumbs"><a href="{{ c.prefix }}/">El Congo Allen</a> / {{ s.title }}</p>
+<h1>{{ s.title }}</h1>
+<p class="lead" style="font-size:20px;color:#ffe3cf;max-width:640px;margin-top:24px">{{ s.short }}</p>
+<div class="btns"><a class="pill pill-gold" href="#contact">{{ c.service_cta }}</a></div>
+</div>
+</section>
+<section class="section">
+<div class="wrap svc-body">{{ s.body | paras | safe }}</div>
+</section>
+<section class="band" aria-label="{{ c.played_with }}">
+<div class="wrap"><span>{{ c.played_with }} →</span><ul>{% for p in people.collaborators %}<li>{{ p }}</li>{% endfor %}</ul></div>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":{{ s.title | json | safe }},"description":{{ s.seo_description | json | safe }},"provider":{"@id":"{{ site.url }}/#person"},"areaServed":["Berlin","Germany","Europe"],"url":"{{ site.url }}{{ s.url }}"}</script>
+{% include "contact.njk" %}

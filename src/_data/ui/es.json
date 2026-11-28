@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "book": "Contratar",
+    "live": "En vivo",
+    "music": "Música",
+    "about": "Sobre mí",
+    "contact": "Contacto"
+  },
+  "upcoming": "Próximas fechas",
+  "past": "Conciertos recientes",
+  "no_upcoming": "Pronto habrá nuevas fechas. ¿Quieres a El Congo en tu evento? Escríbeme.",
+  "tickets": "Entradas",
+  "music_title": "Escucha y mira",
+  "releases_title": "Grabaciones seleccionadas",
+  "form": {
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "type": "Estoy planeando",
+    "types": [
+      "Un evento / festival",
+      "Una fiesta privada / boda",
+      "Una colaboración"
+    ],
+    "date": "Fecha y ciudad",
+    "message": "Cuéntame más",
+    "send": "Enviar"
+  },
+  "thanks_title": "¡Gracias!",
+  "thanks_text": "Tu mensaje ha llegado. Te responderé en menos de 48 horas.",
+  "back_home": "Volver al inicio",
+  "service_cta": "Enviar solicitud",
+  "legal": "Aviso legal",
+  "privacy": "Privacidad",
+  "lang": "es",
+  "label": "Español",
+  "prefix": "/es"
+}

@@ -1,0 +1,10 @@
+{
+  "events": [
+    { "date": "2026-11-14", "title": "20 Years F-Cat Festival", "venue": "Festsaal Kreuzberg", "city": "Berlin", "ticket_url": "https://f-cat.de/en/artist/sonic-interventions-1" },
+    { "date": "2026-09-26", "title": "Sonic Interventions", "venue": "E-WERK", "city": "Freiburg", "ticket_url": "" },
+    { "date": "2026-09-17", "title": "Sonic Interventions", "venue": "Mojo Club", "city": "Hamburg", "ticket_url": "" },
+    { "date": "2026-09-13", "title": "Dumama & El Congo Allen", "venue": "Soft Power", "city": "Berlin", "ticket_url": "" },
+    { "date": "2026-09-12", "title": "In C, with Sasha Waltz & Guests", "venue": "Radialsystem", "city": "Berlin", "ticket_url": "https://www.radialsystem.de/en/veranstaltungen/in-c-special-performance/?date=1789236000" },
+    { "date": "2026-08-06", "title": "Sonic Interventions", "venue": "Gropius Bau", "city": "Berlin", "ticket_url": "" }
+  ]
+}

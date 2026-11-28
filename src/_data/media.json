@@ -1,0 +1,15 @@
+{
+  "videos": [
+    { "title": "Live video 1", "youtube_id": "H5dV4mL4O1o" },
+    { "title": "Live video 2", "youtube_id": "IIw-MEjVA3w" },
+    { "title": "Live video 3", "youtube_id": "x5iat6UmYmc" }
+  ],
+  "releases": [
+    { "title": "Do You Remember?", "artist": "Sonic Interventions", "year": "2024", "role": "Trumpet & horn arrangements", "url": "https://sonicinterventions.bandcamp.com/album/do-you-remember" },
+    { "title": "Ye Ankasa", "artist": "Jembaa Groove", "year": "2024", "role": "Co-writer", "url": "https://jembaagroove.bandcamp.com/album/ye-ankasa-we-ourselves" },
+    { "title": "MTV Unplugged", "artist": "Samy Deluxe", "year": "2018", "role": "Trumpet, DLX Ensemble", "url": "https://www.universal-music.de/samydeluxe/musik/samy-deluxe-mtv-unplugged-baust-of-462682" },
+    { "title": "Exocosmos", "artist": "Jimi Tenor", "year": "2013", "role": "Trumpet", "url": "https://sahkorecordings.bandcamp.com/album/exocosmos-feat-impostor-orchestra" },
+    { "title": "Inspiration Information 4", "artist": "Jimi Tenor & Tony Allen", "year": "2009", "role": "Trumpet & percussion", "url": "https://tonyallen.bandcamp.com/album/inspiration-information-4" },
+    { "title": "Nile", "artist": "Patrice", "year": "2005", "role": "Trumpet", "url": "https://www.qobuz.com/us-en/album/nile-patrice/0828767381022" }
+  ]
+}

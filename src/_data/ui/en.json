@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "book": "Book",
+    "live": "Live",
+    "music": "Music",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "upcoming": "Upcoming",
+  "past": "Recent shows",
+  "no_upcoming": "New dates coming soon. Want El Congo at your event? Get in touch.",
+  "tickets": "Tickets",
+  "music_title": "Listen & watch",
+  "releases_title": "Selected recordings",
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "type": "I'm planning",
+    "types": [
+      "An event / festival",
+      "A private party / wedding",
+      "A collaboration"
+    ],
+    "date": "Date & city",
+    "message": "Tell me more",
+    "send": "Send"
+  },
+  "thanks_title": "Thank you!",
+  "thanks_text": "Your message has arrived. I will get back to you within 48 hours.",
+  "back_home": "Back to the homepage",
+  "service_cta": "Send a booking request",
+  "legal": "Legal notice",
+  "privacy": "Privacy",
+  "lang": "en",
+  "label": "English",
+  "prefix": ""
+}

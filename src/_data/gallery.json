@@ -1,0 +1,10 @@
+{
+  "photos": [
+    { "src": "/assets/gallery-01.jpg", "alt": "Black-and-white photograph of a trumpet performance at Choices Jam 5 in Nairobi" },
+    { "src": "/assets/gallery-02.jpg", "alt": "El Congo Allen playing trumpet on stage in a white shirt" },
+    { "src": "/assets/gallery-04.jpg", "alt": "Black-and-white portrait with a hat and sunglasses" },
+    { "src": "/assets/gallery-05.jpg", "alt": "Portrait with a striped hat and sunglasses" },
+    { "src": "/assets/gallery-07.jpg", "alt": "Musicians and dancers taking a bow on stage" },
+    { "src": "/assets/gallery-08.jpg", "alt": "Full ensemble lined up on stage in front of the audience" }
+  ]
+}

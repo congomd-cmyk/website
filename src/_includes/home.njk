@@ -1,0 +1,117 @@
+{%- set c = i18n[locale] -%}
+{%- set up = events.events | upcoming -%}
+{%- set past = events.events | past -%}
+<section class="hero" id="top">
+<div class="wrap">
+<div class="hero-text">
+<p class="kicker">{{ c.hero.kicker }}</p>
+<h1>{{ c.hero.title }}</h1>
+<p class="lead">{{ c.hero.text }}</p>
+<div class="btns">
+<a class="pill pill-gold" href="#contact">{{ c.hero.cta_primary }}</a>
+<a class="pill pill-line" href="#music">{{ c.hero.cta_secondary }}</a>
+</div>
+</div>
+<div class="hero-img"><img src="{{ site.hero_image }}" alt="{{ site.full_name }}, trumpet, live" width="800" height="1000" fetchpriority="high"></div>
+</div>
+</section>
+
+<section class="band" aria-label="{{ c.played_with }}">
+<div class="wrap"><span>{{ c.played_with }} →</span><ul>{% for p in people.collaborators %}<li>{{ p }}</li>{% endfor %}</ul></div>
+</section>
+
+<section class="section" id="services">
+<div class="wrap">
+<h2 class="h2">{{ c.services_title }}</h2>
+<div class="cards">
+{%- for s in c.services %}
+<a class="card card-{{ loop.index0 }}" href="{{ c.prefix }}/{{ s.slug }}/">
+<h3>{{ s.title }}</h3>
+<span>{{ s.short }}</span>
+<span class="go">{{ s.cta }} →</span>
+</a>
+{%- endfor %}
+</div>
+</div>
+</section>
+
+<section class="section live" id="live">
+<div class="wrap">
+<div class="live-intro">
+<h2 class="h2">{{ c.live_title }}</h2>
+<p>{{ c.live_text }}</p>
+</div>
+<div class="dates">
+<h3>{{ c.upcoming }}</h3>
+{%- for e in up %}
+<div class="date{% if loop.first %} next{% endif %}">
+<time datetime="{{ e.date | iso }}">{{ e.date | day }} {{ e.date | mon }}</time>
+<span class="what"><strong>{{ e.title }}</strong><span>{{ e.venue }}, {{ e.city }} · {{ e.date | year }}</span></span>
+{% if e.ticket_url %}<a href="{{ e.ticket_url }}" rel="noopener">{{ c.tickets }}</a>{% endif %}
+</div>
+{%- else %}
+<p class="muted">{{ c.no_upcoming }} <a href="#contact">→</a></p>
+{%- endfor %}
+{%- if past.length %}
+<h3>{{ c.past }}</h3>
+{%- for e in past.slice(0, 4) %}
+<div class="date">
+<time datetime="{{ e.date | iso }}">{{ e.date | day }} {{ e.date | mon }}</time>
+<span class="what"><strong>{{ e.title }}</strong><span>{{ e.venue }}, {{ e.city }} · {{ e.date | year }}</span></span>
+</div>
+{%- endfor %}
+{%- endif %}
+</div>
+</div>
+</section>
+
+<section class="section" id="music">
+<div class="wrap">
+<h2 class="h2">{{ c.music_title }}</h2>
+<div class="videos">
+{%- for v in media.videos %}
+<div class="yt"><button type="button" data-id="{{ v.youtube_id }}" data-title="{{ v.title }}" aria-label="Play video: {{ v.title }}">
+<span class="play"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#1f1410"/></svg></span>
+<strong>{{ v.title }}</strong><small>YouTube</small></button></div>
+{%- endfor %}
+</div>
+<h3 style="font-size:32px;margin-top:64px">{{ c.releases_title }}</h3>
+<ul class="releases">
+{%- for r in media.releases %}
+<li><a href="{{ r.url }}" rel="noopener"><strong>{{ r.title }}</strong><span>{{ r.artist }} · {{ r.year }} · {{ r.role }}</span></a></li>
+{%- endfor %}
+</ul>
+</div>
+</section>
+
+<section class="section about" id="about">
+<div class="wrap">
+<div class="about-img"><img src="{{ site.about_image }}" alt="{{ site.full_name }} with a golden trumpet" width="800" height="1000" loading="lazy"></div>
+<div class="about-text">
+<h2 class="h2">{{ c.about_title }}</h2>
+{{ c.about_text | paras | safe }}
+</div>
+</div>
+<div class="wrap">
+<div class="gallery">
+{%- for p in gallery.photos %}<img src="{{ p.src }}" alt="{{ p.alt }}" loading="lazy" width="400" height="400">{% endfor %}
+</div>
+</div>
+</section>
+
+{% include "contact.njk" %}
+{%- if up.length %}
+<script type="application/ld+json">
+[{%- for e in up %}{
+"@context":"https://schema.org","@type":"MusicEvent",
+"name":{{ e.title | json | safe }},
+"startDate":{{ e.date | iso | json | safe }},
+"eventStatus":"https://schema.org/EventScheduled",
+"eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
+"location":{"@type":"Place","name":{{ e.venue | json | safe }},"address":{"@type":"PostalAddress","addressLocality":{{ e.city | json | safe }}}},
+"performer":{"@id":"{{ site.url }}/#person"},
+"image":"{{ site.url }}{{ site.share_image }}"{% if e.ticket_url %},
+"offers":{"@type":"Offer","url":{{ e.ticket_url | json | safe }}}{% endif %}
+}{% if not loop.last %},{% endif %}{%- endfor %}]
+</script>
+{%- endif %}

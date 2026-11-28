@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "book": "Buchen",
+    "live": "Live",
+    "music": "Musik",
+    "about": "Über mich",
+    "contact": "Kontakt"
+  },
+  "upcoming": "Nächste Termine",
+  "past": "Letzte Konzerte",
+  "no_upcoming": "Neue Termine folgen bald. Sie möchten El Congo für Ihr Event? Schreiben Sie mir.",
+  "tickets": "Tickets",
+  "music_title": "Hören & sehen",
+  "releases_title": "Ausgewählte Aufnahmen",
+  "form": {
+    "name": "Name",
+    "email": "E-Mail",
+    "type": "Ich plane",
+    "types": [
+      "Ein Event / Festival",
+      "Eine Privatfeier / Hochzeit",
+      "Eine Kollaboration"
+    ],
+    "date": "Datum & Ort",
+    "message": "Erzählen Sie mehr",
+    "send": "Senden"
+  },
+  "thanks_title": "Vielen Dank!",
+  "thanks_text": "Ihre Nachricht ist angekommen. Ich melde mich innerhalb von 48 Stunden.",
+  "back_home": "Zurück zur Startseite",
+  "service_cta": "Buchungsanfrage senden",
+  "legal": "Impressum",
+  "privacy": "Datenschutz",
+  "lang": "de",
+  "label": "Deutsch",
+  "prefix": "/de"
+}

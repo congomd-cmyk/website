@@ -1,0 +1,132 @@
+# Admin panel for elcongoallen.com (Sveltia CMS, compatible with Decap CMS)
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/elcongoallen-site   # <- change this after you create the repo
+  branch: main
+
+media_folder: src/assets/uploads
+public_folder: /assets/uploads
+site_url: https://elcongoallen.com
+display_url: https://elcongoallen.com
+
+collections:
+  - name: pages
+    label: "Texts (EN / DE / ES)"
+    files:
+      - name: en
+        label: "English"
+        file: src/_data/text/en.json
+        fields: &lang_fields
+            - { name: seo_title, label: "Google title (max ~60 characters)", widget: string }
+            - { name: seo_description, label: "Google description (max ~155 characters)", widget: text }
+            - name: hero
+              label: "Top section (hero)"
+              widget: object
+              fields:
+                - { name: kicker, label: "Small label", widget: string }
+                - { name: title, label: "Big headline (new line = line break)", widget: text }
+                - { name: text, label: "Intro text", widget: text }
+                - { name: cta_primary, label: "Button 1", widget: string }
+                - { name: cta_secondary, label: "Button 2", widget: string }
+            - { name: played_with, label: "Label: Played with", widget: string }
+            - { name: services_title, label: "Services headline", widget: string }
+            - name: services
+              label: "Services (Events / Private / Collaborations)"
+              widget: list
+              fields:
+                - { name: title, label: Title, widget: string }
+                - { name: slug, label: "Web address (no spaces, e.g. weddings-berlin)", widget: string }
+                - { name: short, label: "Short text on homepage", widget: text }
+                - { name: cta, label: "Link text", widget: string }
+                - { name: seo_title, label: "Google title", widget: string }
+                - { name: seo_description, label: "Google description", widget: text }
+                - { name: body, label: "Page text (empty line = new paragraph)", widget: text }
+            - { name: live_title, label: "Live headline", widget: string }
+            - { name: live_text, label: "Live intro", widget: text }
+            - { name: about_title, label: "About headline", widget: string }
+            - { name: about_text, label: "Biography (empty line = new paragraph)", widget: text }
+            - { name: contact_title, label: "Contact headline", widget: string }
+            - { name: contact_text, label: "Contact text", widget: text }
+      - { name: de, label: "Deutsch", file: src/_data/text/de.json, fields: *lang_fields }
+      - { name: es, label: "Español", file: src/_data/text/es.json, fields: *lang_fields }
+
+  - name: content
+    label: "Concerts, music & photos"
+    files:
+      - name: events
+        label: "Concert dates"
+        file: src/_data/events.json
+        fields:
+          - name: events
+            label: Concerts
+            label_singular: Concert
+            widget: list
+            summary: "{{date}} · {{title}} · {{city}}"
+            fields:
+              - { name: date, label: Date, widget: datetime, time_format: false, date_format: "DD.MM.YYYY", format: "YYYY-MM-DD" }
+              - { name: title, label: "Name / project", widget: string }
+              - { name: venue, label: Venue, widget: string }
+              - { name: city, label: City, widget: string }
+              - { name: ticket_url, label: "Ticket link (optional)", widget: string, required: false }
+      - name: media
+        label: "Videos & recordings"
+        file: src/_data/media.json
+        fields:
+          - name: videos
+            label: "YouTube videos"
+            widget: list
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: youtube_id, label: "YouTube ID (the part after watch?v=)", widget: string }
+          - name: releases
+            label: Recordings
+            widget: list
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: artist, label: Artist, widget: string }
+              - { name: year, label: Year, widget: string }
+              - { name: role, label: "My role", widget: string }
+              - { name: url, label: Link, widget: string }
+      - name: gallery
+        label: "Photo gallery"
+        file: src/_data/gallery.json
+        fields:
+          - name: photos
+            label: Photos
+            widget: list
+            fields:
+              - { name: src, label: Photo, widget: image }
+              - { name: alt, label: "Description (for Google & blind visitors)", widget: string }
+      - name: people
+        label: "Collaborators"
+        file: src/_data/people.json
+        fields:
+          - { name: collaborators, label: "Names", widget: list }
+
+  - name: settings
+    label: "Contact & settings"
+    files:
+      - name: site
+        label: "Contact, social media, main photos"
+        file: src/_data/site.json
+        fields:
+          - { name: name, label: "Artist name", widget: string }
+          - { name: full_name, label: "Full name", widget: string }
+          - { name: url, label: "Website address", widget: string }
+          - { name: email, label: "Booking email", widget: string }
+          - { name: phone, label: "Phone (optional)", widget: string, required: false }
+          - { name: city, label: City, widget: string }
+          - { name: country, label: Country, widget: string }
+          - { name: hero_image, label: "Top photo", widget: image }
+          - { name: about_image, label: "About photo", widget: image }
+          - { name: share_image, label: "Photo shown when shared on WhatsApp/Facebook", widget: image }
+          - name: social
+            label: "Social media links"
+            widget: object
+            fields:
+              - { name: instagram, label: Instagram, widget: string, required: false }
+              - { name: youtube, label: YouTube, widget: string, required: false }
+              - { name: spotify, label: Spotify, widget: string, required: false }
+              - { name: bandcamp, label: Bandcamp, widget: string, required: false }
+              - { name: facebook, label: Facebook, widget: string, required: false }
+          - { name: impressum, label: "Impressum (address)", widget: text }
