@@ -1,6 +1,6 @@
 # elcongoallen.com
 
-The website of Daniel "El Congo" Allen, in English (`/`), German (`/de/`) and Spanish (`/es/`).
+The website of Daniel "El Congo" Allen in English, German and Spanish. Live on Netlify: https://elcongoallen.netlify.app (GitHub repo and photos are already set up).
 
 ## Setup (one time, about 30 minutes)
 
