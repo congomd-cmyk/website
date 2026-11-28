@@ -1,7 +1,7 @@
 # Admin panel for elcongoallen.com (Sveltia CMS, compatible with Decap CMS)
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/elcongoallen-site   # <- change this after you create the repo
+  repo: congomd-cmyk/website
   branch: main
 
 media_folder: src/assets/uploads
