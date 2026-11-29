@@ -1,0 +1,18 @@
+{%- set rt = {"en":"Live at Studio 111","de":"Live im Studio 111","es":"En vivo en Studio 111"} -%}
+{%- set rs = {"en":"Elektron Digitakt II, Tonverk and trumpet. Berlin, November 2025.","de":"Elektron Digitakt II, Tonverk und Trompete. Berlin, November 2025.","es":"Elektron Digitakt II, Tonverk y trompeta. Berlín, noviembre de 2025."} -%}
+<style>
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.reels video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#1f1410;display:block}
+@media (max-width:700px){.reels{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.reels video{scroll-snap-align:start}}
+</style>
+<section class="section live-reels" id="studio111" style="background:#1f1410;color:#f4ead8">
+<div class="wrap">
+<h2 class="h2" style="color:#f2a93b">{{ rt[locale] }}</h2>
+<p style="margin:-24px 0 32px;color:#dccfba">{{ rs[locale] }}</p>
+<div class="reels">
+{%- for v in ["web-01-trumpet","web-02-dancer","web-03-peak"] %}
+<video src="/assets/video/{{ v }}.mp4" poster="/assets/video/{{ v }}.jpg" autoplay muted loop playsinline preload="metadata" aria-label="{{ rt[locale] }}"></video>
+{%- endfor %}
+</div>
+</div>
+</section>
