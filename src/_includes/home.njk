@@ -20,6 +20,8 @@
 <div class="wrap"><span>{{ c.played_with }} →</span><ul>{% for p in people.collaborators %}<li>{{ p }}</li>{% endfor %}</ul></div>
 </section>
 
+{% include "studio111.njk" %}
+
 <section class="section" id="services">
 <div class="wrap">
 <h2 class="h2">{{ c.services_title }}</h2>
