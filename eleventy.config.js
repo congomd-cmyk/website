@@ -4,6 +4,7 @@ export default function (cfg) {
   cfg.addPassthroughCopy("src/css");
   cfg.addPassthroughCopy("src/admin");
   cfg.addPassthroughCopy({ "src/robots.txt": "robots.txt" });
+  cfg.addPassthroughCopy("src/*.txt"); // IndexNow key
 
   const today = new Date(new Date().toISOString().slice(0, 10));
   const sortAsc = (a, b) => new Date(a.date) - new Date(b.date);
