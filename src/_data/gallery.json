@@ -1,10 +1,40 @@
 {
   "photos": [
-    { "src": "/assets/gallery-01.jpg", "alt": "Black-and-white photograph of a trumpet performance at Choices Jam 5 in Nairobi" },
-    { "src": "/assets/gallery-02.jpg", "alt": "El Congo Allen playing trumpet on stage in a white shirt" },
-    { "src": "/assets/gallery-04.jpg", "alt": "Black-and-white portrait with a hat and sunglasses" },
-    { "src": "/assets/gallery-05.jpg", "alt": "Portrait with a striped hat and sunglasses" },
-    { "src": "/assets/gallery-07.jpg", "alt": "Musicians and dancers taking a bow on stage" },
-    { "src": "/assets/gallery-08.jpg", "alt": "Full ensemble lined up on stage in front of the audience" }
+    {
+      "src": "/assets/gallery-01.jpg",
+      "alt": "Black-and-white photograph of a trumpet performance at Choices Jam 5 in Nairobi",
+      "alt_de": "Schwarz-Weiß-Foto eines Trompetenauftritts bei Choices Jam 5 in Nairobi",
+      "alt_es": "Foto en blanco y negro de una actuación de trompeta en Choices Jam 5 en Nairobi"
+    },
+    {
+      "src": "/assets/gallery-02.jpg",
+      "alt": "El Congo Allen playing trumpet on stage in a white shirt",
+      "alt_de": "El Congo Allen spielt Trompete auf der Bühne im weißen Hemd",
+      "alt_es": "El Congo Allen tocando la trompeta en el escenario con camisa blanca"
+    },
+    {
+      "src": "/assets/gallery-04.jpg",
+      "alt": "Black-and-white portrait with a hat and sunglasses",
+      "alt_de": "Schwarz-Weiß-Porträt mit Hut und Sonnenbrille",
+      "alt_es": "Retrato en blanco y negro con sombrero y gafas de sol"
+    },
+    {
+      "src": "/assets/gallery-05.jpg",
+      "alt": "Portrait with a striped hat and sunglasses",
+      "alt_de": "Porträt mit gestreiftem Hut und Sonnenbrille",
+      "alt_es": "Retrato con sombrero de rayas y gafas de sol"
+    },
+    {
+      "src": "/assets/gallery-07.jpg",
+      "alt": "Musicians and dancers taking a bow on stage",
+      "alt_de": "Musiker und Tänzer verbeugen sich auf der Bühne",
+      "alt_es": "Músicos y bailarines saludando en el escenario"
+    },
+    {
+      "src": "/assets/gallery-08.jpg",
+      "alt": "Full ensemble lined up on stage in front of the audience",
+      "alt_de": "Das ganze Ensemble auf der Bühne vor dem Publikum",
+      "alt_es": "El conjunto completo en el escenario frente al público"
+    }
   ]
 }

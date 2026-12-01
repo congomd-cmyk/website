@@ -23,7 +23,7 @@ collections:
               label: "Top section (hero)"
               widget: object
               fields:
-                - { name: kicker, label: "Small label", widget: string }
+                - { name: kicker, label: "Small label above the headline (part of the H1, keep 'trumpet player in Berlin')", widget: string }
                 - { name: title, label: "Big headline (new line = line break)", widget: text }
                 - { name: text, label: "Intro text", widget: text }
                 - { name: cta_primary, label: "Button 1", widget: string }
@@ -40,7 +40,19 @@ collections:
                 - { name: cta, label: "Link text", widget: string }
                 - { name: seo_title, label: "Google title", widget: string }
                 - { name: seo_description, label: "Google description", widget: text }
-                - { name: body, label: "Page text (empty line = new paragraph)", widget: text }
+                - { name: h1, label: "Page headline (H1, include what + where, e.g. 'Wedding trumpet player in Berlin')", widget: string, required: false }
+                - { name: body, label: "Page text (empty line = new paragraph, '## ' = heading, '- ' = bullet point)", widget: text }
+                - { name: image, label: "Page photo", widget: image, required: false }
+                - { name: image_alt, label: "Photo description (for Google)", widget: string, required: false }
+                - { name: image_width, label: "Photo width (px)", widget: number, required: false }
+                - { name: image_height, label: "Photo height (px)", widget: number, required: false }
+                - name: faq
+                  label: "Questions & answers"
+                  widget: list
+                  required: false
+                  fields:
+                    - { name: q, label: Question, widget: string }
+                    - { name: a, label: Answer, widget: text }
             - { name: live_title, label: "Live headline", widget: string }
             - { name: live_text, label: "Live intro", widget: text }
             - { name: about_title, label: "About headline", widget: string }
@@ -97,6 +109,8 @@ collections:
             fields:
               - { name: src, label: Photo, widget: image }
               - { name: alt, label: "Description (for Google & blind visitors)", widget: string }
+              - { name: alt_de, label: "Description in German", widget: string, required: false }
+              - { name: alt_es, label: "Description in Spanish", widget: string, required: false }
       - name: people
         label: "Collaborators"
         file: src/_data/people.json

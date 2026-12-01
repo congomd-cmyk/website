@@ -1,7 +1,7 @@
 ---js
 {
   layout: "base.njk",
-  pagination: { data: "servicePages", size: 1, alias: "s" },
+  pagination: { data: "servicePages", size: 1, alias: "s", addAllPagesToCollections: true },
   permalink: (d) => d.s.url,
   eleventyComputed: {
     locale: (d) => d.s.locale,
@@ -16,16 +16,37 @@
 <section class="svc-hero">
 <div class="wrap">
 <p class="crumbs"><a href="{{ c.prefix }}/">El Congo Allen</a> / {{ s.title }}</p>
-<h1>{{ s.title }}</h1>
+<h1>{{ s.h1 or s.title }}</h1>
 <p class="lead" style="font-size:20px;color:#ffe3cf;max-width:640px;margin-top:24px">{{ s.short }}</p>
 <div class="btns"><a class="pill pill-gold" href="#contact">{{ c.service_cta }}</a></div>
 </div>
 </section>
 <section class="section">
-<div class="wrap svc-body">{{ s.body | paras | safe }}</div>
+<div class="wrap svc-grid">
+<div class="svc-body">{{ s.body | paras | safe }}
+<p><a class="pill pill-gold" href="#contact">{{ c.service_cta }}</a></p>
+</div>
+{%- if s.image %}
+<figure class="svc-img"><img src="{{ s.image }}" alt="{{ s.image_alt }}" width="{{ s.image_width or 800 }}" height="{{ s.image_height or 1000 }}" loading="lazy"></figure>
+{%- endif %}
+</div>
 </section>
+{%- if s.faq and s.faq.length %}
+<section class="section faq">
+<div class="wrap svc-body">
+<h2>{{ c.faq_title }}</h2>
+{%- for f in s.faq %}
+<h3>{{ f.q }}</h3>
+<p>{{ f.a }}</p>
+{%- endfor %}
+</div>
+</section>
+{%- endif %}
 <section class="band" aria-label="{{ c.played_with }}">
 <div class="wrap"><span>{{ c.played_with }} →</span><ul>{% for p in people.collaborators %}<li>{{ p }}</li>{% endfor %}</ul></div>
 </section>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":{{ s.title | json | safe }},"description":{{ s.seo_description | json | safe }},"provider":{"@id":"{{ site.url }}/#person"},"areaServed":["Berlin","Germany","Europe"],"url":"{{ site.url }}{{ s.url }}"}</script>
+{%- if s.faq and s.faq.length %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in s.faq %}{"@type":"Question","name":{{ f.q | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | json | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}</script>
+{%- endif %}
 {% include "contact.njk" %}

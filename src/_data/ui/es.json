@@ -33,5 +33,9 @@
   "privacy": "Privacidad",
   "lang": "es",
   "label": "Español",
-  "prefix": "/es"
+  "prefix": "/es",
+  "faq_title": "Preguntas y respuestas",
+  "hero_alt": "Daniel \"El Congo\" Allen tocando la trompeta en vivo en el escenario",
+  "about_alt": "Daniel \"El Congo\" Allen, trompetista cubano en Berlín, con una trompeta dorada",
+  "play_video": "Ver vídeo"
 }

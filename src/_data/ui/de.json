@@ -33,5 +33,9 @@
   "privacy": "Datenschutz",
   "lang": "de",
   "label": "Deutsch",
-  "prefix": "/de"
+  "prefix": "/de",
+  "faq_title": "Fragen & Antworten",
+  "hero_alt": "Daniel \"El Congo\" Allen spielt live Trompete auf der Bühne",
+  "about_alt": "Daniel \"El Congo\" Allen, kubanischer Trompeter in Berlin, mit goldener Trompete",
+  "play_video": "Video abspielen"
 }

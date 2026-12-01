@@ -4,15 +4,15 @@
 <section class="hero" id="top">
 <div class="wrap">
 <div class="hero-text">
-<p class="kicker">{{ c.hero.kicker }}</p>
-<h1>{{ c.hero.title }}</h1>
+<h1><span class="kicker">{{ c.hero.kicker }}</span>
+<span class="hero-title">{{ c.hero.title }}</span></h1>
 <p class="lead">{{ c.hero.text }}</p>
 <div class="btns">
 <a class="pill pill-gold" href="#contact">{{ c.hero.cta_primary }}</a>
 <a class="pill pill-line" href="#music">{{ c.hero.cta_secondary }}</a>
 </div>
 </div>
-<div class="hero-img"><img src="{{ site.hero_image }}" alt="{{ site.full_name }}, trumpet, live" width="800" height="1000" fetchpriority="high"></div>
+<div class="hero-img"><img src="{{ site.hero_image }}" alt="{{ c.hero_alt }}" width="800" height="1000" fetchpriority="high"></div>
 </div>
 </section>
 
@@ -72,7 +72,7 @@
 <h2 class="h2">{{ c.music_title }}</h2>
 <div class="videos">
 {%- for v in media.videos %}
-<div class="yt"><button type="button" data-id="{{ v.youtube_id }}" data-title="{{ v.title }}" aria-label="Play video: {{ v.title }}">
+<div class="yt"><button type="button" data-id="{{ v.youtube_id }}" data-title="{{ v.title }}" aria-label="{{ c.play_video }}: {{ v.title }}">
 <span class="play"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#1f1410"/></svg></span>
 <strong>{{ v.title }}</strong><small>YouTube</small></button></div>
 {%- endfor %}
@@ -88,7 +88,7 @@
 
 <section class="section about" id="about">
 <div class="wrap">
-<div class="about-img"><img src="{{ site.about_image }}" alt="{{ site.full_name }} with a golden trumpet" width="800" height="1000" loading="lazy"></div>
+<div class="about-img"><img src="{{ site.about_image }}" alt="{{ c.about_alt }}" width="800" height="1000" loading="lazy"></div>
 <div class="about-text">
 <h2 class="h2">{{ c.about_title }}</h2>
 {{ c.about_text | paras | safe }}
@@ -96,7 +96,7 @@
 </div>
 <div class="wrap">
 <div class="gallery">
-{%- for p in gallery.photos %}<img src="{{ p.src }}" alt="{{ p.alt }}" loading="lazy" width="400" height="400">{% endfor %}
+{%- for p in gallery.photos %}<img src="{{ p.src }}" alt="{{ p['alt_' + locale] or p.alt }}" loading="lazy" width="400" height="400">{% endfor %}
 </div>
 </div>
 </section>

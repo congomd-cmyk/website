@@ -1,8 +1,8 @@
 {
-  "seo_title": "El Congo Allen | Cuban Trumpet Player in Berlin for Events, Weddings & Collaborations",
-  "seo_description": "Daniel \"El Congo\" Allen is a Cuban trumpeter, composer and producer based in Berlin. Book live trumpet for festivals, weddings, private parties, studio sessions and artist collaborations across Europe.",
+  "seo_title": "Cuban Trumpet Player in Berlin | El Congo Allen",
+  "seo_description": "El Congo Allen, Cuban trumpeter and composer in Berlin. Book live trumpet for festivals, weddings, private parties and studio collaborations in Europe.",
   "hero": {
-    "kicker": "Holguín · Havana · Berlin",
+    "kicker": "Cuban trumpet player in Berlin",
     "title": "Trumpet\nthat moves\nthe room",
     "text": "Cuban trumpeter and composer for festivals, weddings and collaborations, from son and Afrobeat to jazz and electronic music.",
     "cta_primary": "Book a show",
@@ -16,27 +16,92 @@
       "title": "Events & festivals",
       "short": "Headline sets with Sonic Interventions, guest solos, club nights and cultural programmes.",
       "cta": "Ask for availability",
-      "seo_title": "Book a Trumpet Player for Festivals & Events in Berlin and Europe | El Congo Allen",
+      "seo_title": "Book a Trumpet Player for Festivals & Events in Berlin",
       "seo_description": "Book Cuban trumpeter El Congo Allen for festivals, concerts, club nights, corporate and cultural events in Berlin, Germany and across Europe.",
-      "body": "From festival main stages to intimate club nights, El Congo brings Afro-Cuban fire, jazz improvisation and electronic textures to every stage. He performs solo, as a featured guest soloist, or with Sonic Interventions, winners of the Deutscher Jazzpreis 2025 (Newcomer of the Year).\n\nRecent stages include Le Guess Who? (Utrecht), Reeperbahn Festival (Hamburg), Gropius Bau, Radialsystem and Festsaal Kreuzberg (Berlin).\n\nAvailable for festivals, concerts, club nights, corporate events, gala evenings, openings and cultural programmes in Germany and internationally."
+      "body": "## Live trumpet for your stage\n\nFrom festival main stages to intimate club nights, El Congo brings Afro-Cuban fire, jazz improvisation and electronic textures to every stage. Born in Holguín, trained at the Instituto Superior de Arte in Havana and based in Berlin, he performs across Europe, Africa and the Americas.\n\n## Formats\n\n- Sonic Interventions: the band that won the Deutscher Jazzpreis 2025 as Newcomer of the Year, for festival and concert slots\n- Live electronic set: trumpet with Elektron machines, from ambient to Afrobeat, for club nights and late slots\n- Guest soloist: a trumpet feature for your band, DJ, orchestra or artist show\n- Solo trumpet for openings, receptions and gala evenings\n\n## Recent stages\n\nLe Guess Who? (Utrecht), Reeperbahn Festival and Mojo Club (Hamburg), E-WERK (Freiburg), Gropius Bau, Radialsystem with Sasha Waltz & Guests, and the 20th anniversary of F-Cat Festival at Festsaal Kreuzberg (Berlin).\n\n## Events I play\n\n- Festivals and concert series\n- Club nights and DJ events\n- Corporate events, product launches and gala dinners\n- Openings, vernissages and cultural programmes\n- Theatre, dance and interdisciplinary productions\n\n## Where\n\nBased in Berlin and available throughout Germany, Europe and internationally. You can book in English, Spanish or German.\n\n## How booking works\n\nSend the date, the city, the type of event and the slot you have in mind using the form below. I reply within 48 hours with availability, the best-fitting format and an offer.",
+      "h1": "Trumpet player for festivals & events",
+      "image_alt": "El Congo Allen playing trumpet on stage at a festival",
+      "faq": [
+        {
+          "q": "Can Sonic Interventions play at our festival?",
+          "a": "Yes. Send the date and the slot, and I will check the band's availability and send an offer for the full line-up."
+        },
+        {
+          "q": "Do you perform outside Berlin?",
+          "a": "Yes, all over Germany, across Europe and further afield. Travel and accommodation are included in the offer."
+        },
+        {
+          "q": "What technical setup do you need?",
+          "a": "It depends on the format. For the band and the electronic set you receive a technical rider with the offer. Solo trumpet needs very little."
+        },
+        {
+          "q": "How far in advance should we book?",
+          "a": "As early as possible, especially for festival season. Short-notice requests are welcome too, just ask."
+        }
+      ],
+      "image": "/assets/gallery-02.jpg",
+      "image_width": 1200,
+      "image_height": 959
     },
     {
       "slug": "weddings-private-events",
       "title": "Private parties",
       "short": "Weddings, birthdays and galas: Cuban son, salsa, jazz standards, solo or with band.",
       "cta": "Plan your night",
-      "seo_title": "Wedding & Private Party Trumpet Player in Berlin | Cuban Live Music | El Congo Allen",
-      "seo_description": "Live Cuban trumpet for weddings, birthdays, receptions and private parties in Berlin and Germany. Son, salsa, jazz standards and Afrobeat, solo or with band.",
-      "body": "Make your celebration unforgettable with live Cuban trumpet. El Congo plays for weddings (ceremony, reception and party), birthdays, anniversaries, gala dinners and private parties.\n\nChoose the sound you want: elegant jazz standards for the reception, Cuban son and bolero for dinner, salsa and Afrobeat to fill the dance floor. Solo trumpet with backing tracks, duo, or full band.\n\nTell me the date, the city and the mood you imagine, and I will send you a proposal."
+      "seo_title": "Wedding Trumpet Player in Berlin | Cuban Live Music",
+      "seo_description": "Live Cuban trumpet for weddings, birthdays, receptions and private parties in Berlin and Germany. Son, salsa, jazz and Afrobeat, solo or with band.",
+      "body": "## Cuban live music for your celebration\n\nMake your wedding or party unforgettable with live trumpet. El Congo plays weddings (ceremony, reception and party), birthdays, anniversaries, gala dinners and private parties in Berlin, across Germany and in Europe.\n\n## Music for every moment\n\n- Ceremony: a trumpet entrance, boleros and romantic classics\n- Reception and dinner: elegant jazz standards, Cuban son and bolero\n- Party: salsa, Afrobeat and Latin grooves to fill the dance floor\n\n## Line-ups\n\n- Solo trumpet with backing tracks\n- Duo\n- Full band\n- Live trumpet together with your DJ\n\n## Who you get\n\nA Cuban trumpeter trained at the Instituto Superior de Arte in Havana, who has played with Tony Allen, Aloe Blacc, Patrice, Gentleman and Samy Deluxe and won the Deutscher Jazzpreis 2025 with Sonic Interventions. The experience of big stages, brought to your celebration.\n\n## Languages\n\nYou can talk to me in English, Spanish or German. That helps with international and Latin American weddings too.\n\n## How it works\n\nTell me the date, the city, the number of guests and the mood you imagine. I reply within 48 hours with a proposal for line-up, music and price.",
+      "h1": "Wedding & party trumpet player in Berlin",
+      "image_alt": "Wedding and party trumpet player El Congo Allen with a golden trumpet",
+      "faq": [
+        {
+          "q": "How much does a wedding trumpet player cost?",
+          "a": "It depends on the line-up, the length and the travel. Send your date and city and you get a clear offer within 48 hours."
+        },
+        {
+          "q": "Can we request songs?",
+          "a": "Yes. Tell me your favourite songs, for example for the entrance or the first dance, and we plan the music together."
+        },
+        {
+          "q": "Do you play outside Berlin?",
+          "a": "Yes, everywhere in Germany and abroad, including destination weddings."
+        },
+        {
+          "q": "What do you need on site?",
+          "a": "For solo trumpet with backing tracks, a power socket and a little space are enough. For duo and band you get the details with the offer."
+        }
+      ],
+      "image": "/assets/el-congo-allen-golden-trumpet.jpeg",
+      "image_width": 1080,
+      "image_height": 1080
     },
     {
       "slug": "collaborations",
       "title": "Collaborations",
       "short": "Studio trumpet, horn arrangements, musical direction, workshops, theatre sound design.",
       "cta": "Let's create",
-      "seo_title": "Session Trumpet, Horn Arrangements & Artist Collaborations | El Congo Allen",
-      "seo_description": "Cuban trumpeter and producer El Congo Allen collaborates with artists, labels, theatres and organisations: studio sessions, horn arrangements, musical direction and workshops.",
-      "body": "El Congo has recorded and toured with Tony Allen, Jimi Tenor, Aloe Blacc, Orlando Julius, Patrice, Gentleman and Samy Deluxe, and creates new work with Sasha Waltz & Guests and Dumama.\n\nFor artists and organisations: studio trumpet (in person or remote recording), horn section arrangements, co-writing and production, musical direction, workshops and education programmes, and sound design for theatre, dance and poetry.\n\nFor cultural institutions, festivals, NGOs and schools: he has led international projects with No Boundaries e.V. in Havana, Dakar, Johannesburg, Wellington and Berlin."
+      "seo_title": "Session Trumpet & Horn Arrangements | El Congo Allen",
+      "seo_description": "Cuban trumpeter and producer El Congo Allen works with artists, labels, theatres and organisations: studio sessions, horn arrangements and workshops.",
+      "body": "## Trumpet, arrangements and creative partnership\n\nEl Congo has recorded and toured with Tony Allen, Jimi Tenor, Aloe Blacc, Orlando Julius, Patrice, Gentleman and Samy Deluxe (MTV Unplugged), and creates new work with Sasha Waltz & Guests and Dumama.\n\n## For artists, producers and labels\n\n- Studio trumpet, in person in Berlin or recorded remotely\n- Horn section arrangements\n- Co-writing and production\n- Live features and guest solos\n\n## For theatre, dance and film\n\n- Sound design and live music for theatre, dance and poetry\n- Musical direction for stage productions\n\n## For cultural institutions, festivals, NGOs and schools\n\n- Workshops and education programmes\n- International exchange projects: as Vice-Director of No Boundaries e.V. since 2017, he has led projects in Havana, Dakar, Johannesburg, Wellington and Berlin\n\n## Selected recordings\n\n- Sonic Interventions, Do You Remember? (2024): trumpet and horn arrangements\n- Jembaa Groove, Ye Ankasa (2024): co-writer\n- Samy Deluxe, MTV Unplugged (2018): trumpet\n- Jimi Tenor & Tony Allen, Inspiration Information 4 (2009): trumpet and percussion\n\n## Start a project\n\nDescribe your idea, timeline and budget in the form below. I reply within 48 hours.",
+      "h1": "Session trumpet & collaborations",
+      "image_alt": "El Congo Allen performing trumpet at Choices Jam 5 in Nairobi, black and white",
+      "faq": [
+        {
+          "q": "Can you record trumpet remotely?",
+          "a": "Yes. Send the session or stems with a reference, and you get back trumpet tracks ready to mix."
+        },
+        {
+          "q": "Do you write horn arrangements?",
+          "a": "Yes, from a single trumpet line to a full horn section, for the studio or for live shows."
+        },
+        {
+          "q": "Do you work with organisations and schools?",
+          "a": "Yes. Workshops, education programmes and international exchange projects are a big part of my work."
+        }
+      ],
+      "image": "/assets/gallery-01.jpg",
+      "image_width": 803,
+      "image_height": 1200
     }
   ],
   "live_title": "On stage",

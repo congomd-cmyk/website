@@ -14,7 +14,17 @@ export default function (cfg) {
   cfg.addFilter("year", (d) => new Date(d).getFullYear());
   cfg.addFilter("iso", (d) => new Date(d).toISOString().slice(0, 10));
   cfg.addFilter("json", (v) => JSON.stringify(v));
-  cfg.addFilter("paras", (t) => (t || "").split(/\n\s*\n/).map((p) => `<p>${p.trim()}</p>`).join(""));
+  // Text blocks separated by an empty line. "## " = heading, lines starting with "- " = bullet list.
+  cfg.addFilter("paras", (t) =>
+    (t || "").split(/\n\s*\n/).map((b) => {
+      b = b.trim();
+      if (b.startsWith("### ")) return `<h3>${b.slice(4)}</h3>`;
+      if (b.startsWith("## ")) return `<h2>${b.slice(3)}</h2>`;
+      const lines = b.split("\n").map((l) => l.trim());
+      if (lines.every((l) => l.startsWith("- "))) return `<ul>${lines.map((l) => `<li>${l.slice(2)}</li>`).join("")}</ul>`;
+      return `<p>${b}</p>`;
+    }).join("")
+  );
 
   return { dir: { input: "src", output: "_site" }, htmlTemplateEngine: "njk" };
 }
