@@ -71,7 +71,7 @@
 <a href="{{ home }}#live">{{ c.nav.live }}</a>
 <a href="{{ home }}#music">{{ c.nav.music }}</a>
 <a href="{{ home }}#about">{{ c.nav.about }}</a>
-{%- if locale == "en" %}<a href="/past-collaborations/">Collaborations</a>{%- endif %}
+<a href="{{ { en: '/past-collaborations/', de: '/de/past-collaborations/', es: '/es/past-collaborations/' }[locale] }}">{{ { en: 'Collaborations', de: 'Kooperationen', es: 'Colaboraciones' }[locale] }}</a>
 <a href="{{ home }}#contact">{{ c.nav.contact }}</a>
 <span class="langs" aria-label="Language">
 {%- for l in ["en","de","es"] %}
