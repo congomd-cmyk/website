@@ -36,6 +36,7 @@
 <link rel="icon" href="/assets/homepage-logo.png">
 {%- set sameAs = [] -%}
 {%- for k, v in site.social %}{% if v %}{% set sameAs = (sameAs.push(v), sameAs) %}{% endif %}{% endfor %}
+{%- for v in site.profiles %}{% set sameAs = (sameAs.push(v), sameAs) %}{% endfor %}
 <script type="application/ld+json">
 {{ {
   "@context": "https://schema.org",

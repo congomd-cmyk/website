@@ -8,12 +8,17 @@
   "email": "booking@elcongoallen.com",
   "phone": "",
   "social": {
-    "instagram": "",
+    "instagram": "https://www.instagram.com/el_congo_allen",
     "youtube": "",
     "spotify": "",
     "bandcamp": "https://sonicinterventions.bandcamp.com/album/do-you-remember",
     "facebook": ""
   },
+  "profiles": [
+    "https://www.allaboutjazz.com/musicians/el-congo-allen",
+    "https://www.adams-music.com/en/artists/adams_brass/daniel-el-congo-allen",
+    "https://www.boell.de/de/node/59901"
+  ],
   "impressum": "Daniel Allen Oberto\n[Street and number]\n[Postcode] Berlin\nEmail: booking@elcongoallen.com",
   "hero_image": "/assets/live.jpg",
   "about_image": "/assets/el-congo-allen-golden-trumpet.jpeg",

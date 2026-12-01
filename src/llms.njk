@@ -1,0 +1,35 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+{%- set c = i18n.en -%}
+# {{ site.name }}
+
+> {{ site.full_name | safe }} is a Cuban-born trumpeter, composer and producer based in Berlin. He studied trumpet in Holguín and at the Instituto Superior de Arte (ISA) in Havana, and won the Deutscher Jazzpreis 2025 (Newcomer of the Year) with the band Sonic Interventions. He has played with Tony Allen, Aloe Blacc, Patrice, Gentleman and Samy Deluxe. Bookable for festivals, events, weddings, private parties and studio collaborations in Berlin, Germany, Europe and internationally. Speaks English, German and Spanish.
+
+## Booking
+- Email: {{ site.email }} (reply within 48 hours)
+- Booking form: {{ site.url }}/#contact
+- Base: Berlin, Germany; travels across Europe and internationally
+
+## What he plays
+- Cuban / Afro-Cuban trumpet, son, salsa, bolero, Afrobeat, contemporary jazz and improvisation
+- Live electronic sets: trumpet with Elektron machines, from ambient to Afrobeat
+- Guest soloist, horn arrangements, studio sessions, sound design for theatre and poetry, workshops
+
+## Services
+{%- for s in c.services %}
+- [{{ s.title | safe }}]({{ site.url }}{{ c.prefix }}/{{ s.slug }}/): {{ s.seo_description | safe }}
+{%- endfor %}
+
+## Other languages
+- [Deutsch]({{ site.url }}{{ i18n.de.prefix }}/)
+- [Español]({{ site.url }}{{ i18n.es.prefix }}/)
+
+## Profiles
+{%- for k, v in site.social %}{% if v %}
+- [{{ k | capitalize }}]({{ v }})
+{%- endif %}{% endfor %}
+{%- for v in site.profiles %}
+- {{ v }}
+{%- endfor %}
