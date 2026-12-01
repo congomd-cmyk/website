@@ -1,0 +1,66 @@
+{%- set t = collab[locale] -%}
+<section class="svc-hero">
+<div class="wrap">
+<p class="crumbs"><a href="{{ i18n[locale].prefix }}/">El Congo Allen</a> / {{ t.crumb }}</p>
+<h1>{{ t.title }}</h1>
+<nav aria-label="{{ t.title }}" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px">
+<a class="pill pill-gold" href="#videos">{{ t.nav.videos }}</a>
+<a class="pill pill-gold" href="#bands">{{ t.nav.bands }}</a>
+<a class="pill pill-gold" href="#recordings">{{ t.nav.recordings }}</a>
+<a class="pill pill-gold" href="#live">{{ t.nav.live }}</a>
+<a class="pill pill-gold" href="#partners">{{ t.nav.partners }}</a>
+</nav>
+</div>
+</section>
+
+<section class="section" id="videos">
+<div class="wrap">
+<h2 class="h2">{{ t.videos_title }}</h2>
+<div class="videos">
+{%- for v in [
+  {id: "H5dV4mL4O1o", title: "Sonic Interventions at Deutscher Jazzpreis 2025 (live)"},
+  {id: "IIw-MEjVA3w", title: "Sonic Interventions: Bangene (live session)"},
+  {id: "x5iat6UmYmc", title: "Samy Deluxe: MTV Unplugged (making-of)"},
+  {id: "2q9set1hWgo", title: "Afrikun Live in Wapi Nairobi"},
+  {id: "hxqatbTWuU0", title: "Electro Trumpet Jam at Solar Club Berlin (2014)"}
+] %}
+<div class="yt"><button type="button" data-id="{{ v.id }}" data-title="{{ v.title }}" aria-label="{{ t.play_video }}: {{ v.title }}"><span class="play"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#1f1410"/></svg></span><strong>{{ v.title }}</strong><small>YouTube</small></button></div>
+{%- endfor %}
+</div>
+<p class="src">{{ t.videos_note }} <a href="https://www.youtube.com/watch?v=H5dV4mL4O1o">Deutscher Jazzpreis</a>, <a href="https://www.youtube.com/watch?v=IIw-MEjVA3w">Bangene</a>, <a href="https://www.youtube.com/watch?v=x5iat6UmYmc">MTV Unplugged</a>, <a href="https://www.youtube.com/watch?v=2q9set1hWgo">Afrikun</a>, <a href="https://www.youtube.com/watch?v=hxqatbTWuU0">Solar Club</a>.</p>
+</div>
+</section>
+
+<section class="section" id="bands">
+<div class="wrap svc-body">
+<h2>{{ t.bands_title }}</h2>
+<ul>{% for b in t.bands %}<li>{{ b }}</li>{% endfor %}</ul>
+</div>
+</section>
+
+<section class="section" id="recordings">
+<div class="wrap svc-body">
+<h2>{{ t.recordings_title }}</h2>
+<ul>{% for r in t.recordings %}<li>{{ r }}</li>{% endfor %}</ul>
+</div>
+</section>
+
+<section class="section" id="live">
+<div class="wrap svc-body">
+<h2>{{ t.live_title }}</h2>
+<ul>{% for l in t.live %}<li>{{ l }}</li>{% endfor %}</ul>
+</div>
+</section>
+
+<section class="section" id="partners">
+<div class="wrap svc-body">
+<h2>{{ t.partners_title }}</h2>
+<p>{{ t.partners_text }}</p>
+<p><a class="pill pill-gold" href="{{ i18n[locale].prefix }}/#contact">{{ t.partners_cta }}</a></p>
+</div>
+</section>
+
+<section class="band" aria-label="{{ t.played_with }}">
+<div class="wrap"><span>{{ t.played_with }} →</span><ul>{% for p in people.collaborators %}<li>{{ p }}</li>{% endfor %}</ul></div>
+</section>
+{% include "contact.njk" %}

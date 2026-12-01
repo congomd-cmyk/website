@@ -1,0 +1,113 @@
+{
+  "en": {
+    "crumb": "Collaborations",
+    "title": "Collaborations",
+    "nav": {"videos": "Videos", "bands": "Bands", "recordings": "Recordings", "live": "Live", "partners": "Partners"},
+    "videos_title": "Videos",
+    "videos_note": "Videos load on click from YouTube. Watch on YouTube:",
+    "bands_title": "Bands and projects",
+    "bands": [
+      "Member of Patrice & The Shashamani Band, 2002–2024.",
+      "Collaboration with Sonic Interventions: trumpet on the album \"Do You Remember?\", Deutscher Jazzpreis 2025 Newcomer of the Year.",
+      "Los Negros Soundsystem with DJ Bongo (Hebert Asprilla): Afro-Cuban folk combined with urban electronics.",
+      "Machete Horns with saxophonist Regis \"KinRe\" Molina.",
+      "Afrikun with Kumar Sublevao-Beat.",
+      "Kelvin Sholar Sextet, Zig Zag Jazz Club Berlin.",
+      "KabuKabu, and the Jimi Tenor and Tony Allen project."
+    ],
+    "recordings_title": "Recordings and credits",
+    "recordings": [
+      "King Khan: <em>The Infinite Ones</em> and <em>The Invaders</em>, trumpet.",
+      "Sonic Interventions: <em>Do You Remember?</em>, trumpet and horn arrangements.",
+      "Jimi Tenor & Tony Allen: <em>Inspiration Information 4</em>, trumpet and percussion.",
+      "Samy Deluxe: MTV Unplugged, trumpet with the DLX Ensemble.",
+      "Stromberg – Der Film (2014), music department."
+    ],
+    "live_title": "Live projects",
+    "live": [
+      "\"In C\" at Radialsystem Berlin, with Sasha Waltz & Guests, Acid Pauli and others.",
+      "Zig Zag Jazz Club Berlin, 2016, with David Gilmore.",
+      "Festivals across Europe, including Rock am Ring, Sunsplash, Jazz à Juan and Sudoeste."
+    ],
+    "partners_title": "Work with partners",
+    "partners_text": "Studio trumpet, horn arrangements, musical direction, workshops and theatre sound design. Send a short note below with the date, the city and what you have in mind.",
+    "partners_cta": "Send a collaboration request",
+    "played_with": "Played with",
+    "play_video": "Play video",
+    "watch_label": "Watch on YouTube"
+  },
+  "de": {
+    "crumb": "Kooperationen",
+    "title": "Kooperationen",
+    "nav": {"videos": "Videos", "bands": "Bands", "recordings": "Aufnahmen", "live": "Live", "partners": "Partner"},
+    "videos_title": "Videos",
+    "videos_note": "Videos werden beim Klick von YouTube geladen. Auf YouTube ansehen:",
+    "bands_title": "Bands und Projekte",
+    "bands": [
+      "Mitglied der Patrice & The Shashamani Band, 2002–2024.",
+      "Kooperation mit Sonic Interventions: Trompete auf dem Album \"Do You Remember?\", Newcomer des Jahres beim Deutschen Jazzpreis 2025.",
+      "Los Negros Soundsystem mit DJ Bongo (Hebert Asprilla): afrokubanische Folklore kombiniert mit urbaner Elektronik.",
+      "Machete Horns mit dem Saxofonisten Regis \"KinRe\" Molina.",
+      "Afrikun mit Kumar Sublevao-Beat.",
+      "Kelvin Sholar Sextet, Zig Zag Jazz Club Berlin.",
+      "KabuKabu sowie das Projekt von Jimi Tenor und Tony Allen."
+    ],
+    "recordings_title": "Aufnahmen und Credits",
+    "recordings": [
+      "King Khan: <em>The Infinite Ones</em> und <em>The Invaders</em>, Trompete.",
+      "Sonic Interventions: <em>Do You Remember?</em>, Trompete und Bläsersätze.",
+      "Jimi Tenor & Tony Allen: <em>Inspiration Information 4</em>, Trompete und Perkussion.",
+      "Samy Deluxe: MTV Unplugged, Trompete mit dem DLX Ensemble.",
+      "Stromberg – Der Film (2014), Musikabteilung."
+    ],
+    "live_title": "Live-Projekte",
+    "live": [
+      "\"In C\" am Radialsystem Berlin, mit Sasha Waltz & Guests, Acid Pauli und anderen.",
+      "Zig Zag Jazz Club Berlin, 2016, mit David Gilmore.",
+      "Festivals in ganz Europa, u. a. Rock am Ring, Sunsplash, Jazz à Juan und Sudoeste."
+    ],
+    "partners_title": "Zusammenarbeit mit Partnern",
+    "partners_text": "Studio-Trompete, Bläsersätze, musikalische Leitung, Workshops und Theater-Sounddesign. Schreib unten eine kurze Nachricht mit Datum, Stadt und deiner Idee.",
+    "partners_cta": "Kooperationsanfrage senden",
+    "played_with": "Gespielt mit",
+    "play_video": "Video abspielen",
+    "watch_label": "Auf YouTube ansehen"
+  },
+  "es": {
+    "crumb": "Colaboraciones",
+    "title": "Colaboraciones",
+    "nav": {"videos": "Vídeos", "bands": "Bandas", "recordings": "Grabaciones", "live": "En directo", "partners": "Socios"},
+    "videos_title": "Vídeos",
+    "videos_note": "Los vídeos se cargan al pulsar desde YouTube. Véelos en YouTube:",
+    "bands_title": "Bandas y proyectos",
+    "bands": [
+      "Miembro de Patrice & The Shashamani Band, 2002–2024.",
+      "Colaboración con Sonic Interventions: trompeta en el álbum \"Do You Remember?\", Newcomer del Año en el Deutscher Jazzpreis 2025.",
+      "Los Negros Soundsystem con DJ Bongo (Hebert Asprilla): folclore afrocubano combinado con electrónica urbana.",
+      "Machete Horns con el saxofonista Regis \"KinRe\" Molina.",
+      "Afrikun con Kumar Sublevao-Beat.",
+      "Kelvin Sholar Sextet, Zig Zag Jazz Club Berlín.",
+      "KabuKabu, y el proyecto de Jimi Tenor y Tony Allen."
+    ],
+    "recordings_title": "Grabaciones y créditos",
+    "recordings": [
+      "King Khan: <em>The Infinite Ones</em> y <em>The Invaders</em>, trompeta.",
+      "Sonic Interventions: <em>Do You Remember?</em>, trompeta y arreglos de viento.",
+      "Jimi Tenor & Tony Allen: <em>Inspiration Information 4</em>, trompeta y percusión.",
+      "Samy Deluxe: MTV Unplugged, trompeta con el DLX Ensemble.",
+      "Stromberg – Der Film (2014), departamento musical."
+    ],
+    "live_title": "Proyectos en directo",
+    "live": [
+      "\"In C\" en Radialsystem Berlín, con Sasha Waltz & Guests, Acid Pauli y otros.",
+      "Zig Zag Jazz Club Berlín, 2016, con David Gilmore.",
+      "Festivales por toda Europa, entre ellos Rock am Ring, Sunsplash, Jazz à Juan y Sudoeste."
+    ],
+    "partners_title": "Colaboraciones con socios",
+    "partners_text": "Trompeta de estudio, arreglos de viento, dirección musical, talleres y diseño sonoro para teatro. Escribe abajo un mensaje breve con la fecha, la ciudad y lo que tienes en mente.",
+    "partners_cta": "Enviar solicitud de colaboración",
+    "played_with": "Tocó con",
+    "play_video": "Reproducir vídeo",
+    "watch_label": "Ver en YouTube"
+  }
+}
