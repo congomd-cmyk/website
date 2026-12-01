@@ -144,3 +144,5 @@ collections:
               - { name: bandcamp, label: Bandcamp, widget: string, required: false }
               - { name: facebook, label: Facebook, widget: string, required: false }
           - { name: impressum, label: "Impressum (address)", widget: text }
+          - { name: google_verification, label: "Google Search Console code (only the content=\"...\" part)", widget: string, required: false }
+          - { name: bing_verification, label: "Bing Webmaster code (optional)", widget: string, required: false }

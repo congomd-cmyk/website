@@ -7,6 +7,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{%- if site.google_verification %}
+<meta name="google-site-verification" content="{{ site.google_verification }}">
+{%- endif %}
+{%- if site.bing_verification %}
+<meta name="msvalidate.01" content="{{ site.bing_verification }}">
+{%- endif %}
 <title>{{ pTitle }}</title>
 <meta name="description" content="{{ pDesc }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
