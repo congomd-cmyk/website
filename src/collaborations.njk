@@ -1,0 +1,48 @@
+---
+layout: base.njk
+permalink: /past-collaborations/
+locale: en
+title: 'Collaborations | El Congo Allen'
+description: 'Collaborations with Daniel "El Congo" Allen: bands, recordings, live projects and sound design, from Cuban son to electronic music.'
+---
+<section class="svc-hero">
+<div class="wrap">
+<p class="crumbs"><a href="/">El Congo Allen</a> / Collaborations</p>
+<h1>Collaborations</h1>
+<p class="lead" style="font-size:20px;color:#ffe3cf;max-width:640px;margin-top:24px">Bands, recordings and projects with Cuban-born trumpeter, composer and producer Daniel "El Congo" Allen, based in Berlin.</p>
+<div class="btns"><a class="pill pill-gold" href="#contact">Let's create together</a></div>
+</div>
+</section>
+<section class="section">
+<div class="wrap svc-body">
+<h2>Bands and projects</h2>
+<ul>
+<li>Member of Patrice &amp; The Shashamani Band, 2002–2024.</li>
+<li>Sonic Interventions: trumpet on the album "Do You Remember?", Deutscher Jazzpreis 2025 Newcomer of the Year.</li>
+<li>Los Negros Soundsystem with DJ Bongo (Hebert Asprilla): Afro-Cuban folk combined with urban electronics.</li>
+<li>Machete Horns with saxophonist Regis "KinRe" Molina.</li>
+<li>Afrikun with Kumar Sublevao-Beat.</li>
+<li>Kelvin Sholar Sextet, Zig Zag Jazz Club Berlin.</li>
+<li>KabuKabu, and the Jimi Tenor and Tony Allen project.</li>
+</ul>
+<h2>Recordings and credits</h2>
+<ul>
+<li>King Khan: <em>The Infinite Ones</em> and <em>The Invaders</em>, trumpet.</li>
+<li>Jimi Tenor &amp; Tony Allen: <em>Inspiration Information 4</em>, trumpet and percussion.</li>
+<li>Samy Deluxe: MTV Unplugged, trumpet with the DLX Ensemble.</li>
+<li>Stromberg – Der Film (2014), music department.</li>
+</ul>
+<h2>Live projects</h2>
+<ul>
+<li>"In C" at Radialsystem Berlin, with Sasha Waltz &amp; Guests, Acid Pauli and others.</li>
+<li>Festivals across Europe, including Rock am Ring, Sunsplash, Jazz à Juan and Sudoeste.</li>
+</ul>
+<h2>Work with partners</h2>
+<p>Studio trumpet, horn arrangements, musical direction, workshops and theatre sound design. Send a short note below with the date, the city and what you have in mind.</p>
+<p><a class="pill pill-gold" href="/#contact">Send a collaboration request</a></p>
+</div>
+</section>
+<section class="band" aria-label="Played with">
+<div class="wrap"><span>Played with →</span><ul>{% for p in people.collaborators %}<li>{{ p }}</li>{% endfor %}</ul></div>
+</section>
+{% include "contact.njk" %}
