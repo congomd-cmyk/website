@@ -20,11 +20,11 @@
 {%- for v in [
   {id: "H5dV4mL4O1o", title: "Sonic Interventions at Deutscher Jazzpreis 2025 (live)"},
   {id: "IIw-MEjVA3w", title: "Sonic Interventions: Bangene (live session)"},
-  {id: "x5iat6UmYmc", title: "Samy Deluxe: MTV Unplugged (making-of)"},
+  {id: "x5iat6UmYmc", title: "Samy Deluxe: SaMTV Unplugged (44 min best of)"},
   {id: "2q9set1hWgo", title: "Afrikun Live in Wapi Nairobi"},
   {id: "hxqatbTWuU0", title: "Electro Trumpet Jam at Solar Club Berlin (2014)"}
 ] %}
-<div class="yt"><button type="button" data-id="{{ v.id }}" data-title="{{ v.title }}" aria-label="{{ t.play_video }}: {{ v.title }}"><span class="play"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#1f1410"/></svg></span><strong>{{ v.title }}</strong><small>YouTube</small></button></div>
+<div class="yt"><button type="button" data-id="{{ v.id }}" data-title="{{ v.title }}" aria-label="{{ t.play_video }}: {{ v.title }}"><span class="play"><img src="/assets/video-thumbs/{{ v.id }}.jpg" alt="" loading="lazy" width="480" height="360"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><strong>{{ v.title }}</strong><small>YouTube</small></button></div>
 {%- endfor %}
 </div>
 <p class="src">{{ t.videos_note }} <a href="https://www.youtube.com/watch?v=H5dV4mL4O1o">Deutscher Jazzpreis</a>, <a href="https://www.youtube.com/watch?v=IIw-MEjVA3w">Bangene</a>, <a href="https://www.youtube.com/watch?v=x5iat6UmYmc">MTV Unplugged</a>, <a href="https://www.youtube.com/watch?v=2q9set1hWgo">Afrikun</a>, <a href="https://www.youtube.com/watch?v=hxqatbTWuU0">Solar Club</a>.</p>
