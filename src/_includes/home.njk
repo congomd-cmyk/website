@@ -2,21 +2,17 @@
 {%- set up = events.events | upcoming -%}
 {%- set past = events.events | past -%}
 <section class="hero" id="top">
-<div class="wrap">
-<div class="hero-text">
-<h1><span class="kicker">{{ c.hero.kicker }}</span>
-<span class="hero-title">{{ c.hero.title }}</span></h1>
+<h1 class="word">{{ site.full_name if false else "El Congo Allen" }}</h1>
+<div class="hero-row">
 <p class="lead">{{ c.hero.text }}</p>
 <div class="btns">
 <a class="pill pill-gold" href="#contact">{{ c.hero.cta_primary }}</a>
 <a class="pill pill-line" href="#music">{{ c.hero.cta_secondary }}</a>
 </div>
 </div>
-<div class="hero-img"><img src="{{ site.hero_image }}" alt="{{ c.hero_alt }}" width="800" height="1000" fetchpriority="high"></div>
-</div>
+<figure class="plate"><img src="{{ site.hero_image }}" alt="{{ c.hero_alt }}" width="1080" height="1080" fetchpriority="high"><figcaption>{{ c.hero.kicker }}</figcaption></figure>
 </section>
-
-<section class="band" aria-label="{{ c.played_with }}">
+<section class="band" id="played" aria-label="{{ c.played_with }}">
 <div class="wrap"><span>{{ c.played_with }} →</span><ul>{% for p in people.collaborators %}<li>{{ p }}</li>{% endfor %}</ul></div>
 </section>
 
@@ -70,14 +66,14 @@
 <section class="section" id="music">
 <div class="wrap">
 <h2 class="h2">{{ c.music_title }}</h2>
-<div class="videos">
+<div class="videos" id="videos">
 {%- for v in media.videos %}
 <div class="yt"><button type="button" data-id="{{ v.youtube_id }}" data-title="{{ v.title }}" aria-label="{{ c.play_video }}: {{ v.title }}">
-<span class="play"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#1f1410"/></svg></span>
+<span class="play"><img src="/assets/video-thumbs/{{ v.youtube_id }}.jpg" alt="" loading="lazy" width="480" height="360"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
 <strong>{{ v.title }}</strong><small>YouTube</small></button></div>
 {%- endfor %}
 </div>
-<h3 style="font-size:32px;margin-top:64px">{{ c.releases_title }}</h3>
+<h3 class="sub">{{ c.releases_title }}</h3>
 <ul class="releases">
 {%- for r in media.releases %}
 <li><a href="{{ r.url }}" rel="noopener"><strong>{{ r.title }}</strong><span>{{ r.artist }} · {{ r.year }} · {{ r.role }}</span></a></li>
@@ -95,7 +91,7 @@
 </div>
 </div>
 <div class="wrap">
-<div class="gallery">
+<div class="gallery" id="gallery" tabindex="0">
 {%- for p in gallery.photos %}<img src="{{ p.src }}" alt="{{ p['alt_' + locale] or p.alt }}" loading="lazy" width="400" height="400">{% endfor %}
 </div>
 </div>

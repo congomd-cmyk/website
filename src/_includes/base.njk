@@ -30,8 +30,9 @@
 <meta property="og:image" content="{{ site.url }}{{ site.share_image }}">
 <meta property="og:locale" content="{{ {'en':'en_GB','de':'de_DE','es':'es_ES'}[locale] }}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1f1410">
-<link rel="preload" href="/assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#f7f6f3">
+<link rel="preload" href="/assets/fonts/unbounded-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/style.css">
 <link rel="icon" href="/assets/homepage-logo.png">
 {%- set sameAs = [] -%}
@@ -68,18 +69,36 @@
 <a class="logo" href="{{ home }}">EL CONGO ALLEN</a>
 <nav class="nav" aria-label="Main">
 <a href="{{ home }}#services">{{ c.nav.book }}</a>
-<a href="{{ home }}#live">{{ c.nav.live }}</a>
-<a href="{{ home }}#music">{{ c.nav.music }}</a>
-<a href="{{ home }}#about">{{ c.nav.about }}</a>
-<a href="{{ { en: '/past-collaborations/', de: '/de/past-collaborations/', es: '/es/past-collaborations/' }[locale] }}">{{ { en: 'Collaborations', de: 'Kooperationen', es: 'Colaboraciones' }[locale] }}</a>
+<div class="dd">
+<button class="ddb" type="button" aria-expanded="false" aria-controls="dd1">{{ { en: 'Collaborations', de: 'Kollaborationen', es: 'Colaboraciones' }[locale] }} <span aria-hidden="true">&#9662;</span></button>
+<div class="ddm" id="dd1" hidden>
+<a href="{{ { en: '/past-collaborations/', de: '/de/past-collaborations/', es: '/es/past-collaborations/' }[locale] }}">{{ { en: 'Collaborations', de: 'Kollaborationen', es: 'Colaboraciones' }[locale] }}</a>
+<a href="/otis-mensah/">Otis Mensah</a>
+<a href="{{ home }}#played">{{ c.played_with }}</a>
+</div>
+</div>
 <a href="/something-else/">Something Else</a>
+<div class="dd">
+<button class="ddb" type="button" aria-expanded="false" aria-controls="dd2">{{ c.nav.music }} <span aria-hidden="true">&#9662;</span></button>
+<div class="ddm" id="dd2" hidden>
+<a href="{{ home }}#music">{{ c.releases_title }}</a>
+<a href="{{ home }}#live">{{ c.nav.live }}</a>
+<a href="{{ home }}#videos">{{ { en: 'Videos', de: 'Videos', es: 'V&iacute;deos' }[locale] }}</a>
+</div>
+</div>
+<a href="{{ home }}#gallery">{{ { en: 'Gallery', de: 'Galerie', es: 'Galer&iacute;a' }[locale] }}</a>
+<a href="{{ home }}#about">{{ c.nav.about }}</a>
 <a href="{{ home }}#contact">{{ c.nav.contact }}</a>
-<span class="langs" aria-label="Language">
-{%- for l in ["en","de","es"] %}
-<a href="{{ (alts[l] if alts else i18n[l].prefix + '/') }}" hreflang="{{ l }}" lang="{{ l }}"{% if l == locale %} aria-current="true"{% endif %}>{{ l | upper }}</a>
-{%- endfor %}
-</span>
 </nav>
+<span class="langs">
+<button id="langBtn" type="button" aria-expanded="false" aria-controls="lmenu" aria-label="Language">{{ locale | upper }} <span aria-hidden="true">&#9662;</span></button>
+<div class="lmenu" id="lmenu" hidden>
+{%- for l in ["en","de","es"] %}{% if l != locale %}
+<a href="{{ (alts[l] if alts else i18n[l].prefix + '/') }}" hreflang="{{ l }}" lang="{{ l }}">{{ l | upper }} &mdash; {{ {'en':'English','de':'Deutsch','es':'Espa&ntilde;ol'}[l] | safe }}</a>
+{%- endif %}{% endfor %}
+</div>
+</span>
+<a class="pill pill-gold" href="{{ home }}#contact">{{ c.hero.cta_primary }}</a>
 </div>
 </header>
 <main id="main">
@@ -93,9 +112,26 @@
 </span>
 <span><a href="/impressum/">{{ c.legal }}</a> · <a href="/datenschutz/">{{ c.privacy }}</a></span>
 </div>
+<div class="footmark"><p class="word" aria-hidden="true">El Congo Allen</p></div>
 </footer>
 <script>
 document.querySelectorAll('.yt button').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1';f.title=b.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;b.replaceWith(f);});});
+(function(){
+var panels=[].slice.call(document.querySelectorAll('.dd')).map(function(d){return [d.querySelector('.ddb'),d.querySelector('.ddm')]});
+var lb=document.getElementById('langBtn'),lm=document.getElementById('lmenu');
+if(lb&&lm)panels.push([lb,lm]);
+function closeAll(){panels.forEach(function(p){p[1].hidden=true;p[0].setAttribute('aria-expanded','false')})}
+panels.forEach(function(p){p[0].addEventListener('click',function(e){e.stopPropagation();var open=p[1].hidden;closeAll();if(open){p[1].hidden=false;p[0].setAttribute('aria-expanded','true')}})});
+document.addEventListener('click',function(e){if(!e.target.closest('.dd,.langs'))closeAll()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
+var words=[].slice.call(document.querySelectorAll('.word'));
+function fit(){words.forEach(function(w){var p=w.parentElement,cs=getComputedStyle(p);w.style.fontSize='120px';var box=p.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-2;w.style.fontSize=Math.max(28,Math.min(250,120*box/w.offsetWidth))+'px'})}
+if(words.length){fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('resize',fit)}
+var lv=[].slice.call(document.querySelectorAll('.loops video'));
+if(lv.length&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&'IntersectionObserver' in window){
+var lo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.play().catch(function(){})}else{e.target.pause()}})},{threshold:.25});
+lv.forEach(function(v){lo.observe(v)})}
+})();
 </script>
 </body>
 </html>
