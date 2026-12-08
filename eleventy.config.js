@@ -5,6 +5,8 @@ export default function (cfg) {
   cfg.addPassthroughCopy("src/admin");
   cfg.addPassthroughCopy({ "src/robots.txt": "robots.txt" });
   cfg.addPassthroughCopy("src/*.txt"); // IndexNow key
+  cfg.addPassthroughCopy({ "src/_headers": "_headers" });
+  cfg.addPassthroughCopy({ "src/_redirects": "_redirects" });
 
   const today = new Date(new Date().toISOString().slice(0, 10));
   const sortAsc = (a, b) => new Date(a.date) - new Date(b.date);

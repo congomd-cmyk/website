@@ -142,6 +142,7 @@ h1,h2,h3{font-family:var(--display);font-weight:800;text-transform:uppercase;lin
 .form textarea{min-height:130px;resize:vertical}
 .form button{justify-self:start}
 .hp{position:absolute;left:-9999px}
+.form-note{grid-column:1/-1;margin:0;font-size:14px;color:var(--mute)}
 @media(max-width:860px){.contact .wrap{grid-template-columns:1fr}}
 @media(max-width:520px){.form{grid-template-columns:1fr}}
 
