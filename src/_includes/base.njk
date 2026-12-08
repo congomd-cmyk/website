@@ -120,10 +120,14 @@ document.querySelectorAll('.yt button').forEach(function(b){b.addEventListener('
 var panels=[].slice.call(document.querySelectorAll('.dd')).map(function(d){return [d.querySelector('.ddb'),d.querySelector('.ddm')]});
 var lb=document.getElementById('langBtn'),lm=document.getElementById('lmenu');
 if(lb&&lm)panels.push([lb,lm]);
+panels.forEach(function(p){document.body.appendChild(p[1])});
 function closeAll(){panels.forEach(function(p){p[1].hidden=true;p[0].setAttribute('aria-expanded','false')})}
-panels.forEach(function(p){p[0].addEventListener('click',function(e){e.stopPropagation();var open=p[1].hidden;closeAll();if(open){p[1].hidden=false;p[0].setAttribute('aria-expanded','true')}})});
-document.addEventListener('click',function(e){if(!e.target.closest('.dd,.langs'))closeAll()});
+function place(){panels.forEach(function(p){if(p[1].hidden)return;var r=p[0].getBoundingClientRect();p[1].style.top=(r.bottom+4)+'px';p[1].style.left=Math.max(8,Math.min(r.left,innerWidth-p[1].offsetWidth-8))+'px'})}
+panels.forEach(function(p){p[0].addEventListener('click',function(e){e.stopPropagation();var open=p[1].hidden;closeAll();if(open){p[1].hidden=false;p[0].setAttribute('aria-expanded','true');place()}})});
+document.addEventListener('click',function(e){if(!e.target.closest('.dd,.langs,.ddm,.lmenu'))closeAll()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
+addEventListener('resize',closeAll);addEventListener('scroll',place,{passive:true});
+var navEl=document.querySelector('.nav');if(navEl)navEl.addEventListener('scroll',place,{passive:true});
 var words=[].slice.call(document.querySelectorAll('.word'));
 function fit(){words.forEach(function(w){var p=w.parentElement,cs=getComputedStyle(p);w.style.fontSize='120px';var box=p.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-2;w.style.fontSize=Math.max(28,Math.min(250,120*box/w.offsetWidth))+'px'})}
 if(words.length){fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('resize',fit)}
