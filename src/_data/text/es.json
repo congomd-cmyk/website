@@ -41,7 +41,10 @@
       ],
       "image": "/assets/gallery-02.jpg",
       "image_width": 1200,
-      "image_height": 959
+      "image_height": 959,
+      "video": "/assets/events/live-party.mp4",
+      "video_poster": "/assets/events/live-party.jpg",
+      "video_caption": "Directo en Berlín — trompeta y electrónica"
     },
     {
       "slug": "bodas-fiestas-privadas",
@@ -73,10 +76,7 @@
       ],
       "image": "/assets/el-congo-allen-golden-trumpet.jpeg",
       "image_width": 1080,
-      "image_height": 1080,
-      "video": "/assets/weddings/live-party.mp4",
-      "video_poster": "/assets/weddings/live-party.jpg",
-      "video_caption": "Directo en Berlín — trompeta y electrónica"
+      "image_height": 1080
     },
     {
       "slug": "colaboraciones",
