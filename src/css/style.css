@@ -184,6 +184,11 @@ h3.sub{font-size:16px;margin:40px 0 12px;text-transform:uppercase;font-family:va
 .svc-grid .svc-body>*{max-width:none}
 .faq h3{font-size:18px;margin-top:22px}
 @media(max-width:860px){.svc-grid{grid-template-columns:1fr}}
+.svc-video-sec{padding-top:0}
+.svc-video{margin:0}
+.svc-video video{width:100%;display:block;background:#141312;aspect-ratio:1280/608}
+.svc-video figcaption{margin-top:10px;font-size:14px;color:var(--mute)}
+
 
 /* legal pages */
 .legal dt{font-weight:700;margin-top:14px}

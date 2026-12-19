@@ -31,6 +31,16 @@
 {%- endif %}
 </div>
 </section>
+{%- if s.video %}
+<section class="section svc-video-sec">
+<div class="wrap">
+<figure class="svc-video">
+<video controls preload="none" playsinline poster="{{ s.video_poster }}" src="{{ s.video }}" aria-label="{{ s.video_caption or s.h1 or s.title }}"></video>
+{%- if s.video_caption %}<figcaption>{{ s.video_caption }}</figcaption>{% endif %}
+</figure>
+</div>
+</section>
+{%- endif %}
 {%- if s.faq and s.faq.length %}
 <section class="section faq">
 <div class="wrap svc-body">

@@ -46,6 +46,9 @@ collections:
                 - { name: image_alt, label: "Photo description (for Google)", widget: string, required: false }
                 - { name: image_width, label: "Photo width (px)", widget: number, required: false }
                 - { name: image_height, label: "Photo height (px)", widget: number, required: false }
+                - { name: video, label: "Page video (MP4)", widget: file, required: false }
+                - { name: video_poster, label: "Video cover image (shown before play)", widget: image, required: false }
+                - { name: video_caption, label: "Video caption", widget: string, required: false }
                 - name: faq
                   label: "Questions & answers"
                   widget: list
