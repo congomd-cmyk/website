@@ -44,7 +44,14 @@
       "image_height": 959,
       "video": "/assets/events/live-party.mp4",
       "video_poster": "/assets/events/live-party.jpg",
-      "video_caption": "Live set in Berlin — trumpet and electronics"
+      "video_caption": "Live set in Berlin — trumpet and electronics",
+      "projects": [
+        {
+          "name": "MD PROJECT",
+          "video": "/assets/events/md-project.mp4",
+          "poster": "/assets/events/md-project.jpg"
+        }
+      ]
     },
     {
       "slug": "weddings-private-events",

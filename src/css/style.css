@@ -188,6 +188,20 @@ h3.sub{font-size:16px;margin:40px 0 12px;text-transform:uppercase;font-family:va
 .svc-video{margin:0}
 .svc-video video{width:100%;display:block;background:#141312;aspect-ratio:1280/608}
 .svc-video figcaption{margin-top:10px;font-size:14px;color:var(--mute)}
+/* service projects */
+.svc-projects h2{font-family:var(--display);font-size:clamp(26px,3vw,38px);margin:0 0 28px}
+.proj{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);grid-template-areas:"video name" "video body";column-gap:clamp(20px,4vw,48px);align-content:start;margin-bottom:48px}
+.proj-name{grid-area:name}
+.proj-video{grid-area:video}
+.proj-body{grid-area:body}
+.proj:last-child{margin-bottom:0}
+.proj-video{margin:0}
+.proj-video video{width:100%;display:block;background:#141312;aspect-ratio:9/16;border:1px solid var(--ink)}
+.proj-name{font-family:var(--display);font-size:clamp(20px,2.2vw,26px);margin:0 0 14px;text-transform:uppercase;letter-spacing:.02em}
+.proj-body p{margin:0 0 14px;max-width:60ch}
+.proj-lineup{margin:0 0 14px;padding-left:18px}
+.proj-lineup li{margin-bottom:6px}
+@media(max-width:860px){.proj{grid-template-columns:1fr;grid-template-areas:"name" "video" "body";row-gap:16px}.proj-video{max-width:360px;margin:0 auto;width:100%}}
 
 
 /* legal pages */

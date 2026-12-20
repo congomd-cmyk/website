@@ -44,7 +44,14 @@
       "image_height": 959,
       "video": "/assets/events/live-party.mp4",
       "video_poster": "/assets/events/live-party.jpg",
-      "video_caption": "Directo en Berlín — trompeta y electrónica"
+      "video_caption": "Directo en Berlín — trompeta y electrónica",
+      "projects": [
+        {
+          "name": "MD PROJECT",
+          "video": "/assets/events/md-project.mp4",
+          "poster": "/assets/events/md-project.jpg"
+        }
+      ]
     },
     {
       "slug": "bodas-fiestas-privadas",

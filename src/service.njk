@@ -41,6 +41,28 @@
 </div>
 </section>
 {%- endif %}
+{%- if s.projects and s.projects.length %}
+<section class="section svc-projects">
+<div class="wrap">
+<h2>{{ c.projects_title }}</h2>
+{%- for p in s.projects %}
+<article class="proj">
+<h3 class="proj-name">{{ p.name }}</h3>
+<figure class="proj-video">
+<video controls preload="none" playsinline poster="{{ p.poster }}" src="{{ p.video }}" aria-label="{{ p.name }}"></video>
+</figure>
+<div class="proj-body">
+{%- if p.text %}{{ p.text | paras | safe }}{% endif %}
+{%- if p.lineup and p.lineup.length %}
+<ul class="proj-lineup">{% for m in p.lineup %}<li>{{ m }}</li>{% endfor %}</ul>
+{%- endif %}
+{%- if p.link %}<p><a class="pill pill-gold" href="{{ p.link }}">{{ p.link_label or c.service_cta }}</a></p>{% endif %}
+</div>
+</article>
+{%- endfor %}
+</div>
+</section>
+{%- endif %}
 {%- if s.faq and s.faq.length %}
 <section class="section faq">
 <div class="wrap svc-body">
