@@ -68,7 +68,7 @@
 <div class="wrap">
 <a class="logo" href="{{ home }}">EL CONGO ALLEN</a>
 <nav class="nav" aria-label="Main">
-<a href="{{ home }}#services">{{ c.nav.book }}</a>
+<a href="{{ c.prefix }}/{{ c.services[0].slug }}/">{{ c.nav.events }}</a>
 <div class="dd">
 <button class="ddb" type="button" aria-expanded="false" aria-controls="dd1">{{ { en: 'Collaborations', de: 'Kollaborationen', es: 'Colaboraciones' }[locale] }} <span aria-hidden="true">&#9662;</span></button>
 <div class="ddm" id="dd1" hidden>
@@ -83,12 +83,13 @@
 <div class="ddm" id="dd2" hidden>
 <a href="{{ home }}#music">{{ c.releases_title }}</a>
 <a href="{{ home }}#live">{{ c.nav.live }}</a>
-<a href="{{ home }}#videos">{{ { en: 'Videos', de: 'Videos', es: 'V&iacute;deos' }[locale] }}</a>
+<a href="{{ home }}#videos">{{ { en: 'Videos', de: 'Videos', es: 'Vídeos' }[locale] }}</a>
 </div>
 </div>
-<a href="{{ home }}#gallery">{{ { en: 'Gallery', de: 'Galerie', es: 'Galer&iacute;a' }[locale] }}</a>
+<a href="{{ home }}#gallery">{{ { en: 'Gallery', de: 'Galerie', es: 'Galería' }[locale] }}</a>
 <a href="{{ home }}#about">{{ c.nav.about }}</a>
 <a href="{{ home }}#contact">{{ c.nav.contact }}</a>
+<a href="{{ home }}#services">{{ c.nav.book }}</a>
 </nav>
 <span class="langs">
 <button id="langBtn" type="button" aria-expanded="false" aria-controls="lmenu" aria-label="Language">{{ locale | upper }} <span aria-hidden="true">&#9662;</span></button>
