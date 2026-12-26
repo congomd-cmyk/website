@@ -2,7 +2,14 @@
   "en": {
     "crumb": "Collaborations",
     "title": "Collaborations",
-    "nav": {"videos": "Videos", "bands": "Bands", "recordings": "Recordings", "live": "Live", "partners": "Partners"},
+    "nav": {
+      "videos": "Videos",
+      "bands": "Bands",
+      "recordings": "Recordings",
+      "live": "Live",
+      "partners": "Partners",
+      "links": "Links"
+    },
     "videos_title": "Videos",
     "videos_note": "Videos load on click from YouTube. Watch on YouTube:",
     "bands_title": "Bands and projects",
@@ -34,12 +41,90 @@
     "partners_cta": "Send a collaboration request",
     "played_with": "Played with",
     "play_video": "Play video",
-    "watch_label": "Watch on YouTube"
+    "watch_label": "Watch on YouTube",
+    "links_title": "Links and credits",
+    "links_intro": "Verified pages online that name Daniel \"El Congo\" Allen.",
+    "link_groups": [
+      {
+        "title": "Albums and radio",
+        "items": [
+          {
+            "label": "Sonic Interventions: Do You Remember? (Agogo Records, 2024)",
+            "url": "https://sonicinterventions.bandcamp.com/album/do-you-remember"
+          },
+          {
+            "label": "Jimi Tenor & Tony Allen: Inspiration Information 4 (2009)",
+            "url": "https://tonyallen.bandcamp.com/album/inspiration-information-4"
+          },
+          {
+            "label": "Jimi Tenor: Exocosmos (2013)",
+            "url": "https://sahkorecordings.bandcamp.com/album/exocosmos-feat-impostor-orchestra"
+          },
+          {
+            "label": "Patrice: Nile (2005)",
+            "url": "https://www.qobuz.com/us-en/album/nile-patrice/0828767381022"
+          },
+          {
+            "label": "Refuge Worldwide radio: Music Shrine with Amuleto Manuela (2025)",
+            "url": "https://refugeworldwide.com/radio/music-shrine-amuleto-manuela-and-daniel-el-congo-allen-02-dec-2025"
+          }
+        ]
+      },
+      {
+        "title": "Events and festivals",
+        "items": [
+          {
+            "label": "Deutscher Jazzpreis 2025: Sonic Interventions",
+            "url": "https://www.deutscher-jazzpreis.de/en/preistraeger-innen/do-you-remember-sonic-interventions/"
+          },
+          {
+            "label": "Gropius Bau Berlin: Sonic Interventions",
+            "url": "https://www.berlinerfestspiele.de/en/gropius-bau/programm/2026/veranstaltungen/spaetschicht-x-al-berlin/sonic-interventions"
+          },
+          {
+            "label": "HKW Berlin: Afro-Sonic Mapping Opening (2019)",
+            "url": "https://archiv.hkw.de/en/programm/beitragende_hkw/a/daniel_allen.php"
+          },
+          {
+            "label": "Zig Zag Jazz Club Berlin: Kelvin Sholar Sextet (2025)",
+            "url": "https://www.zigzag-jazzclub.berlin/program-mai/kelvinsholarsextet"
+          }
+        ]
+      },
+      {
+        "title": "Press and bios",
+        "items": [
+          {
+            "label": "Adams Musical Instruments: artist page",
+            "url": "https://www.adams-music.com/en/artists/adams_brass/daniel-el-congo-allen"
+          },
+          {
+            "label": "Heinrich-Böll-Stiftung: El Congo Allen (2016)",
+            "url": "https://www.boell.de/de/2016/02/17/el-congo-allen-trompete-percussion"
+          },
+          {
+            "label": "Universität Bielefeld: Los Negros Soundsystem",
+            "url": "https://www.uni-bielefeld.de/einrichtungen/cias/forschung/black-americas/translocal-sounds/losnegros"
+          },
+          {
+            "label": "World Music Central: Sonic Interventions album",
+            "url": "https://worldmusiccentral.org/?p=104239"
+          }
+        ]
+      }
+    ]
   },
   "de": {
     "crumb": "Kooperationen",
     "title": "Kooperationen",
-    "nav": {"videos": "Videos", "bands": "Bands", "recordings": "Aufnahmen", "live": "Live", "partners": "Partner"},
+    "nav": {
+      "videos": "Videos",
+      "bands": "Bands",
+      "recordings": "Aufnahmen",
+      "live": "Live",
+      "partners": "Partner",
+      "links": "Links"
+    },
     "videos_title": "Videos",
     "videos_note": "Videos werden beim Klick von YouTube geladen. Auf YouTube ansehen:",
     "bands_title": "Bands und Projekte",
@@ -71,12 +156,90 @@
     "partners_cta": "Kooperationsanfrage senden",
     "played_with": "Gespielt mit",
     "play_video": "Video abspielen",
-    "watch_label": "Auf YouTube ansehen"
+    "watch_label": "Auf YouTube ansehen",
+    "links_title": "Links und Credits",
+    "links_intro": "Geprüfte Seiten im Netz, die Daniel \"El Congo\" Allen nennen.",
+    "link_groups": [
+      {
+        "title": "Alben und Radio",
+        "items": [
+          {
+            "label": "Sonic Interventions: Do You Remember? (Agogo Records, 2024)",
+            "url": "https://sonicinterventions.bandcamp.com/album/do-you-remember"
+          },
+          {
+            "label": "Jimi Tenor & Tony Allen: Inspiration Information 4 (2009)",
+            "url": "https://tonyallen.bandcamp.com/album/inspiration-information-4"
+          },
+          {
+            "label": "Jimi Tenor: Exocosmos (2013)",
+            "url": "https://sahkorecordings.bandcamp.com/album/exocosmos-feat-impostor-orchestra"
+          },
+          {
+            "label": "Patrice: Nile (2005)",
+            "url": "https://www.qobuz.com/us-en/album/nile-patrice/0828767381022"
+          },
+          {
+            "label": "Refuge Worldwide radio: Music Shrine with Amuleto Manuela (2025)",
+            "url": "https://refugeworldwide.com/radio/music-shrine-amuleto-manuela-and-daniel-el-congo-allen-02-dec-2025"
+          }
+        ]
+      },
+      {
+        "title": "Events und Festivals",
+        "items": [
+          {
+            "label": "Deutscher Jazzpreis 2025: Sonic Interventions",
+            "url": "https://www.deutscher-jazzpreis.de/en/preistraeger-innen/do-you-remember-sonic-interventions/"
+          },
+          {
+            "label": "Gropius Bau Berlin: Sonic Interventions",
+            "url": "https://www.berlinerfestspiele.de/en/gropius-bau/programm/2026/veranstaltungen/spaetschicht-x-al-berlin/sonic-interventions"
+          },
+          {
+            "label": "HKW Berlin: Afro-Sonic Mapping Opening (2019)",
+            "url": "https://archiv.hkw.de/en/programm/beitragende_hkw/a/daniel_allen.php"
+          },
+          {
+            "label": "Zig Zag Jazz Club Berlin: Kelvin Sholar Sextet (2025)",
+            "url": "https://www.zigzag-jazzclub.berlin/program-mai/kelvinsholarsextet"
+          }
+        ]
+      },
+      {
+        "title": "Presse und Biografien",
+        "items": [
+          {
+            "label": "Adams Musical Instruments: artist page",
+            "url": "https://www.adams-music.com/en/artists/adams_brass/daniel-el-congo-allen"
+          },
+          {
+            "label": "Heinrich-Böll-Stiftung: El Congo Allen (2016)",
+            "url": "https://www.boell.de/de/2016/02/17/el-congo-allen-trompete-percussion"
+          },
+          {
+            "label": "Universität Bielefeld: Los Negros Soundsystem",
+            "url": "https://www.uni-bielefeld.de/einrichtungen/cias/forschung/black-americas/translocal-sounds/losnegros"
+          },
+          {
+            "label": "World Music Central: Sonic Interventions album",
+            "url": "https://worldmusiccentral.org/?p=104239"
+          }
+        ]
+      }
+    ]
   },
   "es": {
     "crumb": "Colaboraciones",
     "title": "Colaboraciones",
-    "nav": {"videos": "Vídeos", "bands": "Bandas", "recordings": "Grabaciones", "live": "En directo", "partners": "Socios"},
+    "nav": {
+      "videos": "Vídeos",
+      "bands": "Bandas",
+      "recordings": "Grabaciones",
+      "live": "En directo",
+      "partners": "Socios",
+      "links": "Enlaces"
+    },
     "videos_title": "Vídeos",
     "videos_note": "Los vídeos se cargan al pulsar desde YouTube. Véelos en YouTube:",
     "bands_title": "Bandas y proyectos",
@@ -108,6 +271,77 @@
     "partners_cta": "Enviar solicitud de colaboración",
     "played_with": "Tocó con",
     "play_video": "Reproducir vídeo",
-    "watch_label": "Ver en YouTube"
+    "watch_label": "Ver en YouTube",
+    "links_title": "Enlaces y créditos",
+    "links_intro": "Páginas verificadas en internet que nombran a Daniel \"El Congo\" Allen.",
+    "link_groups": [
+      {
+        "title": "Álbumes y radio",
+        "items": [
+          {
+            "label": "Sonic Interventions: Do You Remember? (Agogo Records, 2024)",
+            "url": "https://sonicinterventions.bandcamp.com/album/do-you-remember"
+          },
+          {
+            "label": "Jimi Tenor & Tony Allen: Inspiration Information 4 (2009)",
+            "url": "https://tonyallen.bandcamp.com/album/inspiration-information-4"
+          },
+          {
+            "label": "Jimi Tenor: Exocosmos (2013)",
+            "url": "https://sahkorecordings.bandcamp.com/album/exocosmos-feat-impostor-orchestra"
+          },
+          {
+            "label": "Patrice: Nile (2005)",
+            "url": "https://www.qobuz.com/us-en/album/nile-patrice/0828767381022"
+          },
+          {
+            "label": "Refuge Worldwide radio: Music Shrine with Amuleto Manuela (2025)",
+            "url": "https://refugeworldwide.com/radio/music-shrine-amuleto-manuela-and-daniel-el-congo-allen-02-dec-2025"
+          }
+        ]
+      },
+      {
+        "title": "Eventos y festivales",
+        "items": [
+          {
+            "label": "Deutscher Jazzpreis 2025: Sonic Interventions",
+            "url": "https://www.deutscher-jazzpreis.de/en/preistraeger-innen/do-you-remember-sonic-interventions/"
+          },
+          {
+            "label": "Gropius Bau Berlin: Sonic Interventions",
+            "url": "https://www.berlinerfestspiele.de/en/gropius-bau/programm/2026/veranstaltungen/spaetschicht-x-al-berlin/sonic-interventions"
+          },
+          {
+            "label": "HKW Berlin: Afro-Sonic Mapping Opening (2019)",
+            "url": "https://archiv.hkw.de/en/programm/beitragende_hkw/a/daniel_allen.php"
+          },
+          {
+            "label": "Zig Zag Jazz Club Berlin: Kelvin Sholar Sextet (2025)",
+            "url": "https://www.zigzag-jazzclub.berlin/program-mai/kelvinsholarsextet"
+          }
+        ]
+      },
+      {
+        "title": "Prensa y biografías",
+        "items": [
+          {
+            "label": "Adams Musical Instruments: artist page",
+            "url": "https://www.adams-music.com/en/artists/adams_brass/daniel-el-congo-allen"
+          },
+          {
+            "label": "Heinrich-Böll-Stiftung: El Congo Allen (2016)",
+            "url": "https://www.boell.de/de/2016/02/17/el-congo-allen-trompete-percussion"
+          },
+          {
+            "label": "Universität Bielefeld: Los Negros Soundsystem",
+            "url": "https://www.uni-bielefeld.de/einrichtungen/cias/forschung/black-americas/translocal-sounds/losnegros"
+          },
+          {
+            "label": "World Music Central: Sonic Interventions album",
+            "url": "https://worldmusiccentral.org/?p=104239"
+          }
+        ]
+      }
+    ]
   }
 }
